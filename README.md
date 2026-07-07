@@ -5,6 +5,8 @@ Root folder for the public paper corpus, frozen datasets, and publication result
 Official publication package:
 
 - `release/zenodo_v1/`
+- `CITATION.cff`
+- `.zenodo.json`
 
 ## Layout
 

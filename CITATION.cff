@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+title: "Decliv Atlas Corpus"
+message: "If you use this corpus, please cite it using the metadata below."
+type: dataset
+authors:
+  - family-names: "Alfaro Resendiz"
+    given-names: "Diego Armando"
+abstract: >
+  Public corpus for Decliv Atlas containing the frozen paper package, frozen
+  datasets, reproducibility artifacts, publication figures, and release
+  manifests.
+keywords:
+  - Decliv Atlas
+  - graph curvature
+  - reproducibility
+  - publication corpus
+  - datasets

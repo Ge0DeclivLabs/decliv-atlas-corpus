@@ -1,0 +1,22 @@
+{
+  "title": "Decliv Atlas Corpus",
+  "description": "Public corpus for Decliv Atlas containing frozen paper materials, datasets, results, figures, and publication manifests.",
+  "upload_type": "dataset",
+  "publication_date": "2026-07-07",
+  "creators": [
+    {
+      "name": "Diego Armando Alfaro Resendiz",
+      "affiliation": "Independent"
+    }
+  ],
+  "keywords": [
+    "Decliv Atlas",
+    "graph curvature",
+    "reproducibility",
+    "publication corpus",
+    "datasets"
+  ],
+  "license": "other-proprietary",
+  "access_right": "open",
+  "prereserve_doi": true
+}
