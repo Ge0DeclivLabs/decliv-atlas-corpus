@@ -1,0 +1,1844 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "jost_liu_triangle_extended",
+      "match_kind": "theoretical_case",
+      "dataset_id": "triangle_summary_exact",
+      "graph": {
+        "directed": false,
+        "node_count": 3,
+        "edge_count": 3
+      },
+      "omitted_families": [],
+      "claim": {
+        "mean_forman_edge": 0.0,
+        "mean_ricci_edge": 0.75,
+        "positive_ricci_share": 1.0,
+        "negative_forman_share": 0.0,
+        "split_accuracy": null
+      },
+      "metadata": {
+        "exact_status": "NumericOnly",
+        "certification_status": "NotRequested",
+        "degraded_from": null,
+        "degradation_reason": null
+      },
+      "combinatorial": {
+        "connected_components": 1,
+        "biconnected_components": 1,
+        "articulation_points": 0,
+        "bridges": 0,
+        "max_core": 2,
+        "triangle_motifs": 1,
+        "wedge_motifs": 3,
+        "cycle4_motifs": 0,
+        "quotient_nodes": 1,
+        "quotient_edges": 0,
+        "certificate_count": 6
+      },
+      "battery": {
+        "edge_forman": {
+          "count": 3,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 3,
+          "positive": 0
+        },
+        "edge_ricci": {
+          "count": 3,
+          "mean": 0.75,
+          "min": 0.75,
+          "max": 0.75,
+          "negative": 0,
+          "zero": 0,
+          "positive": 3
+        },
+        "edge_ricci_directed": null,
+        "edge_ricci_entropic": {
+          "count": 3,
+          "mean": 0.0,
+          "min": -0.0,
+          "max": -0.0,
+          "negative": 0,
+          "zero": 3,
+          "positive": 0
+        },
+        "node_sectional": {
+          "count": 3,
+          "mean": 0.5,
+          "min": 0.5,
+          "max": 0.5,
+          "negative": 0,
+          "zero": 0,
+          "positive": 3
+        },
+        "node_bakry": {
+          "count": 3,
+          "mean": 2.5,
+          "min": 2.5,
+          "max": 2.5,
+          "negative": 0,
+          "zero": 0,
+          "positive": 3
+        },
+        "spectral_lambda2": null,
+        "spectral_cut_sign": null,
+        "spectral_local_lambda2": {
+          "count": 3,
+          "mean": 1.5,
+          "min": 1.5,
+          "max": 1.5,
+          "negative": 0,
+          "zero": 0,
+          "positive": 3
+        },
+        "spectral_node_heat": null,
+        "node_knill": {
+          "count": 3,
+          "mean": 0.333333333333,
+          "min": 0.333333333333,
+          "max": 0.333333333333,
+          "negative": 0,
+          "zero": 0,
+          "positive": 3
+        },
+        "node_clustering": {
+          "count": 3,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 3,
+          "positive": 0
+        },
+        "edge_balanced_forman": {
+          "count": 3,
+          "mean": 3.0,
+          "min": 3.0,
+          "max": 3.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 3
+        },
+        "edge_lin_lu_yau": {
+          "count": 3,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 3,
+          "positive": 0
+        },
+        "edge_multiscale_ricci": {
+          "count": 9,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 9,
+          "positive": 0
+        },
+        "node_effective_resistance": {
+          "count": 3,
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 3
+        },
+        "node_menger": {
+          "count": 3,
+          "mean": 0.333333333333,
+          "min": 0.333333333333,
+          "max": 0.333333333333,
+          "negative": 0,
+          "zero": 0,
+          "positive": 3
+        },
+        "edge_wasserstein_exact": {
+          "count": 3,
+          "mean": 0.5,
+          "min": 0.5,
+          "max": 0.5,
+          "negative": 0,
+          "zero": 0,
+          "positive": 3
+        },
+        "node_spectral_heat_expansion": {
+          "count": 3,
+          "mean": 0.4,
+          "min": 0.4,
+          "max": 0.4,
+          "negative": 0,
+          "zero": 0,
+          "positive": 3
+        },
+        "edge_coarse_ricci": {
+          "count": 3,
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 3
+        }
+      },
+      "reference": {
+        "reference_dataset_id": "triangle_summary_exact",
+        "ollivier_alpha_0_5_mean": 0.75,
+        "forman_1d_mean": 0.0,
+        "forman_augmented_mean": 3.0,
+        "delta_vs_canonical_ricci": 0.0,
+        "delta_vs_canonical_forman": 0.0
+      }
+    },
+    {
+      "id": "jost_liu_bridge_extended",
+      "match_kind": "theoretical_case",
+      "dataset_id": "bridge_graph_medium",
+      "graph": {
+        "directed": false,
+        "node_count": 8,
+        "edge_count": 7
+      },
+      "omitted_families": [],
+      "claim": {
+        "mean_forman_edge": 0.285714285714,
+        "mean_ricci_edge": 0.142857142857,
+        "positive_ricci_share": 0.285714285714,
+        "negative_forman_share": 0.0,
+        "split_accuracy": null
+      },
+      "metadata": {
+        "exact_status": "NumericOnly",
+        "certification_status": "NotRequested",
+        "degraded_from": null,
+        "degradation_reason": null
+      },
+      "combinatorial": {
+        "connected_components": 1,
+        "biconnected_components": 7,
+        "articulation_points": 6,
+        "bridges": 7,
+        "max_core": 1,
+        "triangle_motifs": 0,
+        "wedge_motifs": 6,
+        "cycle4_motifs": 0,
+        "quotient_nodes": 7,
+        "quotient_edges": 11,
+        "certificate_count": 38
+      },
+      "battery": {
+        "edge_forman": {
+          "count": 7,
+          "mean": 0.285714285714,
+          "min": 0.0,
+          "max": 1.0,
+          "negative": 0,
+          "zero": 5,
+          "positive": 2
+        },
+        "edge_ricci": {
+          "count": 7,
+          "mean": 0.142857142857,
+          "min": 0.0,
+          "max": 0.5,
+          "negative": 0,
+          "zero": 5,
+          "positive": 2
+        },
+        "edge_ricci_directed": null,
+        "edge_ricci_entropic": {
+          "count": 7,
+          "mean": 0.0,
+          "min": -0.0,
+          "max": -0.0,
+          "negative": 0,
+          "zero": 7,
+          "positive": 0
+        },
+        "node_sectional": {
+          "count": 6,
+          "mean": -1.0,
+          "min": -1.0,
+          "max": -1.0,
+          "negative": 6,
+          "zero": 0,
+          "positive": 0
+        },
+        "node_bakry": {
+          "count": 8,
+          "mean": 2.125,
+          "min": 1.0,
+          "max": 3.5,
+          "negative": 0,
+          "zero": 0,
+          "positive": 8
+        },
+        "spectral_lambda2": 0.086741410401,
+        "spectral_cut_sign": {
+          "negative": 4,
+          "zero": 0,
+          "positive": 4
+        },
+        "spectral_local_lambda2": {
+          "count": 8,
+          "mean": 0.25728922069,
+          "min": 0.0,
+          "max": 1.0,
+          "negative": 0,
+          "zero": 4,
+          "positive": 4
+        },
+        "spectral_node_heat": {
+          "count": 8,
+          "mean": 0.526979763219,
+          "min": 0.462921263759,
+          "max": 0.710869554949,
+          "negative": 0,
+          "zero": 0,
+          "positive": 8
+        },
+        "node_knill": {
+          "count": 8,
+          "mean": 0.125,
+          "min": 0.0,
+          "max": 0.5,
+          "negative": 0,
+          "zero": 6,
+          "positive": 2
+        },
+        "node_clustering": {
+          "count": 8,
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 8
+        },
+        "edge_balanced_forman": {
+          "count": 7,
+          "mean": 2.285714285714,
+          "min": 2.0,
+          "max": 3.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 7
+        },
+        "edge_lin_lu_yau": {
+          "count": 7,
+          "mean": -0.452380952381,
+          "min": -0.5,
+          "max": -0.333333333333,
+          "negative": 7,
+          "zero": 0,
+          "positive": 0
+        },
+        "edge_multiscale_ricci": {
+          "count": 21,
+          "mean": -0.296560846561,
+          "min": -0.4,
+          "max": -0.166666666667,
+          "negative": 21,
+          "zero": 0,
+          "positive": 0
+        },
+        "node_effective_resistance": {
+          "count": 8,
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 8
+        },
+        "node_menger": {
+          "count": 8,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 8,
+          "positive": 0
+        },
+        "edge_wasserstein_exact": {
+          "count": 7,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 7,
+          "positive": 0
+        },
+        "node_spectral_heat_expansion": {
+          "count": 8,
+          "mean": 0.408333333333,
+          "min": 0.333333333333,
+          "max": 0.5,
+          "negative": 0,
+          "zero": 0,
+          "positive": 8
+        },
+        "edge_coarse_ricci": {
+          "count": 7,
+          "mean": 0.728571428571,
+          "min": 0.666666666667,
+          "max": 0.8,
+          "negative": 0,
+          "zero": 0,
+          "positive": 7
+        }
+      },
+      "reference": {
+        "reference_dataset_id": "bridge_graph_medium",
+        "ollivier_alpha_0_5_mean": 0.142857142857,
+        "forman_1d_mean": 0.285714285714,
+        "forman_augmented_mean": 0.285714285714,
+        "delta_vs_canonical_ricci": -0.0,
+        "delta_vs_canonical_forman": -0.0
+      }
+    },
+    {
+      "id": "asai_yamada_dense_extended",
+      "match_kind": "theoretical_case",
+      "dataset_id": "dense_cluster_summary",
+      "graph": {
+        "directed": false,
+        "node_count": 6,
+        "edge_count": 12
+      },
+      "omitted_families": [],
+      "claim": {
+        "mean_forman_edge": -4.166666666667,
+        "mean_ricci_edge": 0.477083333333,
+        "positive_ricci_share": 1.0,
+        "negative_forman_share": 1.0,
+        "split_accuracy": null
+      },
+      "metadata": {
+        "exact_status": "NumericOnly",
+        "certification_status": "NotRequested",
+        "degraded_from": null,
+        "degradation_reason": null
+      },
+      "combinatorial": {
+        "connected_components": 1,
+        "biconnected_components": 1,
+        "articulation_points": 0,
+        "bridges": 0,
+        "max_core": 3,
+        "triangle_motifs": 9,
+        "wedge_motifs": 37,
+        "cycle4_motifs": 16,
+        "quotient_nodes": 1,
+        "quotient_edges": 0,
+        "certificate_count": 6
+      },
+      "battery": {
+        "edge_forman": {
+          "count": 12,
+          "mean": -4.166666666667,
+          "min": -5.0,
+          "max": -3.0,
+          "negative": 12,
+          "zero": 0,
+          "positive": 0
+        },
+        "edge_ricci": {
+          "count": 12,
+          "mean": 0.477083333333,
+          "min": 0.375,
+          "max": 0.625,
+          "negative": 0,
+          "zero": 0,
+          "positive": 12
+        },
+        "edge_ricci_directed": null,
+        "edge_ricci_entropic": {
+          "count": 12,
+          "mean": -0.001583348234,
+          "min": -0.091160778397,
+          "max": 0.089257420526,
+          "negative": 3,
+          "zero": 6,
+          "positive": 3
+        },
+        "node_sectional": {
+          "count": 6,
+          "mean": 0.091666666667,
+          "min": 0.0,
+          "max": 0.25,
+          "negative": 0,
+          "zero": 3,
+          "positive": 3
+        },
+        "node_bakry": {
+          "count": 6,
+          "mean": 3.833333333333,
+          "min": 3.0,
+          "max": 5.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 6
+        },
+        "spectral_lambda2": 0.615555276727,
+        "spectral_cut_sign": {
+          "negative": 4,
+          "zero": 0,
+          "positive": 2
+        },
+        "spectral_local_lambda2": {
+          "count": 6,
+          "mean": 0.765619297503,
+          "min": 0.706569053063,
+          "max": 0.779193596477,
+          "negative": 0,
+          "zero": 0,
+          "positive": 6
+        },
+        "spectral_node_heat": {
+          "count": 6,
+          "mean": 0.515532947899,
+          "min": 0.414588796633,
+          "max": 0.680266810789,
+          "negative": 0,
+          "zero": 0,
+          "positive": 6
+        },
+        "node_knill": {
+          "count": 6,
+          "mean": 0.166666666667,
+          "min": 0.083333333333,
+          "max": 0.333333333333,
+          "negative": 0,
+          "zero": 0,
+          "positive": 6
+        },
+        "node_clustering": {
+          "count": 6,
+          "mean": 0.272222222222,
+          "min": 0.166666666667,
+          "max": 0.333333333333,
+          "negative": 0,
+          "zero": 0,
+          "positive": 6
+        },
+        "edge_balanced_forman": {
+          "count": 12,
+          "mean": -5.25,
+          "min": -6.0,
+          "max": -3.0,
+          "negative": 12,
+          "zero": 0,
+          "positive": 0
+        },
+        "edge_lin_lu_yau": {
+          "count": 12,
+          "mean": -0.212632275132,
+          "min": -0.428571428571,
+          "max": 0.0,
+          "negative": 11,
+          "zero": 1,
+          "positive": 0
+        },
+        "edge_multiscale_ricci": {
+          "count": 36,
+          "mean": -0.139392269253,
+          "min": -0.342857142857,
+          "max": 0.0,
+          "negative": 33,
+          "zero": 3,
+          "positive": 0
+        },
+        "node_effective_resistance": {
+          "count": 6,
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 6
+        },
+        "node_menger": {
+          "count": 6,
+          "mean": 0.333333333333,
+          "min": 0.333333333333,
+          "max": 0.333333333333,
+          "negative": 0,
+          "zero": 0,
+          "positive": 6
+        },
+        "edge_wasserstein_exact": {
+          "count": 12,
+          "mean": 0.504166666667,
+          "min": 0.25,
+          "max": 0.75,
+          "negative": 0,
+          "zero": 0,
+          "positive": 12
+        },
+        "node_spectral_heat_expansion": {
+          "count": 6,
+          "mean": 0.229886399004,
+          "min": 0.214285714286,
+          "max": 0.25,
+          "negative": 0,
+          "zero": 0,
+          "positive": 6
+        },
+        "edge_coarse_ricci": {
+          "count": 12,
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 12
+        }
+      },
+      "reference": {
+        "reference_dataset_id": "dense_cluster_summary",
+        "ollivier_alpha_0_5_mean": 0.477083333333,
+        "forman_1d_mean": -4.166666666667,
+        "forman_augmented_mean": 2.583333333333,
+        "delta_vs_canonical_ricci": -0.0,
+        "delta_vs_canonical_forman": -0.0
+      }
+    },
+    {
+      "id": "asai_yamada_k4_minus_edge_extended",
+      "match_kind": "theoretical_case",
+      "dataset_id": "complete_k4_minus_edge",
+      "graph": {
+        "directed": false,
+        "node_count": 4,
+        "edge_count": 5
+      },
+      "omitted_families": [],
+      "claim": {
+        "mean_forman_edge": -1.2,
+        "mean_ricci_edge": 0.533333333333,
+        "positive_ricci_share": 1.0,
+        "negative_forman_share": 1.0,
+        "split_accuracy": null
+      },
+      "metadata": {
+        "exact_status": "NumericOnly",
+        "certification_status": "NotRequested",
+        "degraded_from": null,
+        "degradation_reason": null
+      },
+      "combinatorial": {
+        "connected_components": 1,
+        "biconnected_components": 1,
+        "articulation_points": 0,
+        "bridges": 0,
+        "max_core": 2,
+        "triangle_motifs": 2,
+        "wedge_motifs": 8,
+        "cycle4_motifs": 1,
+        "quotient_nodes": 1,
+        "quotient_edges": 0,
+        "certificate_count": 6
+      },
+      "battery": {
+        "edge_forman": {
+          "count": 5,
+          "mean": -1.2,
+          "min": -2.0,
+          "max": -1.0,
+          "negative": 5,
+          "zero": 0,
+          "positive": 0
+        },
+        "edge_ricci": {
+          "count": 5,
+          "mean": 0.533333333333,
+          "min": 0.5,
+          "max": 0.666666666667,
+          "negative": 0,
+          "zero": 0,
+          "positive": 5
+        },
+        "edge_ricci_directed": null,
+        "edge_ricci_entropic": {
+          "count": 5,
+          "mean": 0.086304621736,
+          "min": -0.0,
+          "max": 0.107880777169,
+          "negative": 0,
+          "zero": 1,
+          "positive": 4
+        },
+        "node_sectional": {
+          "count": 4,
+          "mean": 0.25,
+          "min": 0.0,
+          "max": 0.5,
+          "negative": 0,
+          "zero": 2,
+          "positive": 2
+        },
+        "node_bakry": {
+          "count": 4,
+          "mean": 3.0,
+          "min": 2.0,
+          "max": 4.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 4
+        },
+        "spectral_lambda2": 0.975275609495,
+        "spectral_cut_sign": {
+          "negative": 1,
+          "zero": 0,
+          "positive": 3
+        },
+        "spectral_local_lambda2": {
+          "count": 4,
+          "mean": 0.903672390352,
+          "min": 0.817833391067,
+          "max": 0.989511389637,
+          "negative": 0,
+          "zero": 0,
+          "positive": 4
+        },
+        "spectral_node_heat": {
+          "count": 4,
+          "mean": 0.543762851504,
+          "min": 0.470346152518,
+          "max": 0.623602485832,
+          "negative": 0,
+          "zero": 0,
+          "positive": 4
+        },
+        "node_knill": {
+          "count": 4,
+          "mean": 0.25,
+          "min": 0.166666666667,
+          "max": 0.333333333333,
+          "negative": 0,
+          "zero": 0,
+          "positive": 4
+        },
+        "node_clustering": {
+          "count": 4,
+          "mean": 0.166666666667,
+          "min": 0.0,
+          "max": 0.333333333333,
+          "negative": 0,
+          "zero": 2,
+          "positive": 2
+        },
+        "edge_balanced_forman": {
+          "count": 5,
+          "mean": 1.2,
+          "min": 1.0,
+          "max": 2.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 5
+        },
+        "edge_lin_lu_yau": {
+          "count": 5,
+          "mean": -0.16,
+          "min": -0.2,
+          "max": 0.0,
+          "negative": 4,
+          "zero": 1,
+          "positive": 0
+        },
+        "edge_multiscale_ricci": {
+          "count": 15,
+          "mean": -0.104888888889,
+          "min": -0.16,
+          "max": 0.0,
+          "negative": 12,
+          "zero": 3,
+          "positive": 0
+        },
+        "node_effective_resistance": {
+          "count": 4,
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 4
+        },
+        "node_menger": {
+          "count": 4,
+          "mean": 0.333333333333,
+          "min": 0.333333333333,
+          "max": 0.333333333333,
+          "negative": 0,
+          "zero": 0,
+          "positive": 4
+        },
+        "edge_wasserstein_exact": {
+          "count": 5,
+          "mean": 0.4,
+          "min": 0.333333333333,
+          "max": 0.666666666667,
+          "negative": 0,
+          "zero": 0,
+          "positive": 5
+        },
+        "node_spectral_heat_expansion": {
+          "count": 4,
+          "mean": 0.330357142857,
+          "min": 0.285714285714,
+          "max": 0.375,
+          "negative": 0,
+          "zero": 0,
+          "positive": 4
+        },
+        "edge_coarse_ricci": {
+          "count": 5,
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 5
+        }
+      },
+      "reference": {
+        "reference_dataset_id": "complete_k4_minus_edge",
+        "ollivier_alpha_0_5_mean": 0.533333333333,
+        "forman_1d_mean": -1.2,
+        "forman_augmented_mean": 2.4,
+        "delta_vs_canonical_ricci": -0.0,
+        "delta_vs_canonical_forman": 0.0
+      }
+    },
+    {
+      "id": "asai_yamada_k5_minus_two_adjacent_edges_extended",
+      "match_kind": "theoretical_case",
+      "dataset_id": "complete_k5_minus_two_adjacent_edges",
+      "graph": {
+        "directed": false,
+        "node_count": 5,
+        "edge_count": 8
+      },
+      "omitted_families": [],
+      "claim": {
+        "mean_forman_edge": -2.5,
+        "mean_ricci_edge": 0.5,
+        "positive_ricci_share": 1.0,
+        "negative_forman_share": 1.0,
+        "split_accuracy": null
+      },
+      "metadata": {
+        "exact_status": "NumericOnly",
+        "certification_status": "NotRequested",
+        "degraded_from": null,
+        "degradation_reason": null
+      },
+      "combinatorial": {
+        "connected_components": 1,
+        "biconnected_components": 1,
+        "articulation_points": 0,
+        "bridges": 0,
+        "max_core": 3,
+        "triangle_motifs": 4,
+        "wedge_motifs": 18,
+        "cycle4_motifs": 5,
+        "quotient_nodes": 1,
+        "quotient_edges": 0,
+        "certificate_count": 6
+      },
+      "battery": {
+        "edge_forman": {
+          "count": 8,
+          "mean": -2.5,
+          "min": -3.0,
+          "max": -2.0,
+          "negative": 8,
+          "zero": 0,
+          "positive": 0
+        },
+        "edge_ricci": {
+          "count": 8,
+          "mean": 0.5,
+          "min": 0.5,
+          "max": 0.5,
+          "negative": 0,
+          "zero": 0,
+          "positive": 8
+        },
+        "edge_ricci_directed": null,
+        "edge_ricci_entropic": {
+          "count": 8,
+          "mean": -0.005578588783,
+          "min": -0.111571775657,
+          "max": 0.089257420526,
+          "negative": 2,
+          "zero": 4,
+          "positive": 2
+        },
+        "node_sectional": {
+          "count": 5,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 5,
+          "positive": 0
+        },
+        "node_bakry": {
+          "count": 5,
+          "mean": 3.5,
+          "min": 3.5,
+          "max": 3.5,
+          "negative": 0,
+          "zero": 0,
+          "positive": 5
+        },
+        "spectral_lambda2": 0.986383472295,
+        "spectral_cut_sign": {
+          "negative": 2,
+          "zero": 0,
+          "positive": 3
+        },
+        "spectral_local_lambda2": {
+          "count": 5,
+          "mean": 0.871366456871,
+          "min": 0.849783664813,
+          "max": 0.89922884821,
+          "negative": 0,
+          "zero": 0,
+          "positive": 5
+        },
+        "spectral_node_heat": {
+          "count": 5,
+          "mean": 0.491222405007,
+          "min": 0.45669052631,
+          "max": 0.622076134262,
+          "negative": 0,
+          "zero": 0,
+          "positive": 5
+        },
+        "node_knill": {
+          "count": 5,
+          "mean": 0.2,
+          "min": 0.166666666667,
+          "max": 0.333333333333,
+          "negative": 0,
+          "zero": 0,
+          "positive": 5
+        },
+        "node_clustering": {
+          "count": 5,
+          "mean": 0.333333333333,
+          "min": 0.333333333333,
+          "max": 0.333333333333,
+          "negative": 0,
+          "zero": 0,
+          "positive": 5
+        },
+        "edge_balanced_forman": {
+          "count": 8,
+          "mean": -1.5,
+          "min": -2.0,
+          "max": -1.0,
+          "negative": 8,
+          "zero": 0,
+          "positive": 0
+        },
+        "edge_lin_lu_yau": {
+          "count": 8,
+          "mean": -0.238095238095,
+          "min": -0.333333333333,
+          "max": -0.142857142857,
+          "negative": 8,
+          "zero": 0,
+          "positive": 0
+        },
+        "edge_multiscale_ricci": {
+          "count": 24,
+          "mean": -0.156084656085,
+          "min": -0.266666666667,
+          "max": -0.071428571429,
+          "negative": 24,
+          "zero": 0,
+          "positive": 0
+        },
+        "node_effective_resistance": {
+          "count": 5,
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 5
+        },
+        "node_menger": {
+          "count": 5,
+          "mean": 0.333333333333,
+          "min": 0.333333333333,
+          "max": 0.333333333333,
+          "negative": 0,
+          "zero": 0,
+          "positive": 5
+        },
+        "edge_wasserstein_exact": {
+          "count": 8,
+          "mean": 0.416666666667,
+          "min": 0.333333333333,
+          "max": 0.5,
+          "negative": 0,
+          "zero": 0,
+          "positive": 8
+        },
+        "node_spectral_heat_expansion": {
+          "count": 5,
+          "mean": 0.27972027972,
+          "min": 0.272727272727,
+          "max": 0.307692307692,
+          "negative": 0,
+          "zero": 0,
+          "positive": 5
+        },
+        "edge_coarse_ricci": {
+          "count": 8,
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 8
+        }
+      },
+      "reference": {
+        "reference_dataset_id": "complete_k5_minus_two_adjacent_edges",
+        "ollivier_alpha_0_5_mean": 0.5,
+        "forman_1d_mean": -2.5,
+        "forman_augmented_mean": 2.0,
+        "delta_vs_canonical_ricci": 0.0,
+        "delta_vs_canonical_forman": 0.0
+      }
+    },
+    {
+      "id": "asai_yamada_k5_minus_edge_extended",
+      "match_kind": "theoretical_case",
+      "dataset_id": "complete_k5_minus_edge",
+      "graph": {
+        "directed": false,
+        "node_count": 5,
+        "edge_count": 9
+      },
+      "omitted_families": [],
+      "claim": {
+        "mean_forman_edge": -3.333333333333,
+        "mean_ricci_edge": 0.541666666667,
+        "positive_ricci_share": 1.0,
+        "negative_forman_share": 1.0,
+        "split_accuracy": null
+      },
+      "metadata": {
+        "exact_status": "NumericOnly",
+        "certification_status": "NotRequested",
+        "degraded_from": null,
+        "degradation_reason": null
+      },
+      "combinatorial": {
+        "connected_components": 1,
+        "biconnected_components": 1,
+        "articulation_points": 0,
+        "bridges": 0,
+        "max_core": 3,
+        "triangle_motifs": 7,
+        "wedge_motifs": 24,
+        "cycle4_motifs": 9,
+        "quotient_nodes": 1,
+        "quotient_edges": 0,
+        "certificate_count": 6
+      },
+      "battery": {
+        "edge_forman": {
+          "count": 9,
+          "mean": -3.333333333333,
+          "min": -4.0,
+          "max": -3.0,
+          "negative": 9,
+          "zero": 0,
+          "positive": 0
+        },
+        "edge_ricci": {
+          "count": 9,
+          "mean": 0.541666666667,
+          "min": 0.5,
+          "max": 0.625,
+          "negative": 0,
+          "zero": 0,
+          "positive": 9
+        },
+        "edge_ricci_directed": null,
+        "edge_ricci_entropic": {
+          "count": 9,
+          "mean": 0.059504947017,
+          "min": -0.0,
+          "max": 0.089257420526,
+          "negative": 0,
+          "zero": 3,
+          "positive": 6
+        },
+        "node_sectional": {
+          "count": 5,
+          "mean": 0.35,
+          "min": 0.25,
+          "max": 0.5,
+          "negative": 0,
+          "zero": 0,
+          "positive": 5
+        },
+        "node_bakry": {
+          "count": 5,
+          "mean": 3.9,
+          "min": 3.5,
+          "max": 4.5,
+          "negative": 0,
+          "zero": 0,
+          "positive": 5
+        },
+        "spectral_lambda2": 0.796794777046,
+        "spectral_cut_sign": {
+          "negative": 2,
+          "zero": 0,
+          "positive": 3
+        },
+        "spectral_local_lambda2": {
+          "count": 5,
+          "mean": 0.776775173891,
+          "min": 0.765671712816,
+          "max": 0.793430365505,
+          "negative": 0,
+          "zero": 0,
+          "positive": 5
+        },
+        "spectral_node_heat": {
+          "count": 5,
+          "mean": 0.510409265337,
+          "min": 0.375347058173,
+          "max": 0.730388900388,
+          "negative": 0,
+          "zero": 0,
+          "positive": 5
+        },
+        "node_knill": {
+          "count": 5,
+          "mean": 0.2,
+          "min": 0.166666666667,
+          "max": 0.25,
+          "negative": 0,
+          "zero": 0,
+          "positive": 5
+        },
+        "node_clustering": {
+          "count": 5,
+          "mean": 0.1,
+          "min": 0.0,
+          "max": 0.166666666667,
+          "negative": 0,
+          "zero": 2,
+          "positive": 3
+        },
+        "edge_balanced_forman": {
+          "count": 9,
+          "mean": -3.0,
+          "min": -3.0,
+          "max": -3.0,
+          "negative": 9,
+          "zero": 0,
+          "positive": 0
+        },
+        "edge_lin_lu_yau": {
+          "count": 9,
+          "mean": -0.095238095238,
+          "min": -0.142857142857,
+          "max": 0.0,
+          "negative": 6,
+          "zero": 3,
+          "positive": 0
+        },
+        "edge_multiscale_ricci": {
+          "count": 27,
+          "mean": -0.062433862434,
+          "min": -0.114285714286,
+          "max": 0.0,
+          "negative": 18,
+          "zero": 9,
+          "positive": 0
+        },
+        "node_effective_resistance": {
+          "count": 5,
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 5
+        },
+        "node_menger": {
+          "count": 5,
+          "mean": 0.333333333333,
+          "min": 0.333333333333,
+          "max": 0.333333333333,
+          "negative": 0,
+          "zero": 0,
+          "positive": 5
+        },
+        "edge_wasserstein_exact": {
+          "count": 9,
+          "mean": 0.583333333333,
+          "min": 0.5,
+          "max": 0.75,
+          "negative": 0,
+          "zero": 0,
+          "positive": 9
+        },
+        "node_spectral_heat_expansion": {
+          "count": 5,
+          "mean": 0.252307692308,
+          "min": 0.230769230769,
+          "max": 0.266666666667,
+          "negative": 0,
+          "zero": 0,
+          "positive": 5
+        },
+        "edge_coarse_ricci": {
+          "count": 9,
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 9
+        }
+      },
+      "reference": {
+        "reference_dataset_id": "complete_k5_minus_edge",
+        "ollivier_alpha_0_5_mean": 0.541666666667,
+        "forman_1d_mean": -3.333333333333,
+        "forman_augmented_mean": 3.666666666667,
+        "delta_vs_canonical_ricci": 0.0,
+        "delta_vs_canonical_forman": 0.0
+      }
+    },
+    {
+      "id": "asai_yamada_k6_minus_perfect_matching_extended",
+      "match_kind": "theoretical_case",
+      "dataset_id": "complete_k6_minus_perfect_matching",
+      "graph": {
+        "directed": false,
+        "node_count": 6,
+        "edge_count": 12
+      },
+      "omitted_families": [],
+      "claim": {
+        "mean_forman_edge": -4.0,
+        "mean_ricci_edge": 0.5,
+        "positive_ricci_share": 1.0,
+        "negative_forman_share": 1.0,
+        "split_accuracy": null
+      },
+      "metadata": {
+        "exact_status": "NumericOnly",
+        "certification_status": "NotRequested",
+        "degraded_from": null,
+        "degradation_reason": null
+      },
+      "combinatorial": {
+        "connected_components": 1,
+        "biconnected_components": 1,
+        "articulation_points": 0,
+        "bridges": 0,
+        "max_core": 4,
+        "triangle_motifs": 8,
+        "wedge_motifs": 36,
+        "cycle4_motifs": 15,
+        "quotient_nodes": 1,
+        "quotient_edges": 0,
+        "certificate_count": 6
+      },
+      "battery": {
+        "edge_forman": {
+          "count": 12,
+          "mean": -4.0,
+          "min": -4.0,
+          "max": -4.0,
+          "negative": 12,
+          "zero": 0,
+          "positive": 0
+        },
+        "edge_ricci": {
+          "count": 12,
+          "mean": 0.5,
+          "min": 0.5,
+          "max": 0.5,
+          "negative": 0,
+          "zero": 0,
+          "positive": 12
+        },
+        "edge_ricci_directed": null,
+        "edge_ricci_entropic": {
+          "count": 12,
+          "mean": 0.0,
+          "min": -0.0,
+          "max": -0.0,
+          "negative": 0,
+          "zero": 12,
+          "positive": 0
+        },
+        "node_sectional": {
+          "count": 6,
+          "mean": 0.0,
+          "min": 0.0,
+          "max": 0.0,
+          "negative": 0,
+          "zero": 6,
+          "positive": 0
+        },
+        "node_bakry": {
+          "count": 6,
+          "mean": 5.0,
+          "min": 5.0,
+          "max": 5.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 6
+        },
+        "spectral_lambda2": 1.0,
+        "spectral_cut_sign": {
+          "negative": 3,
+          "zero": 0,
+          "positive": 3
+        },
+        "spectral_local_lambda2": {
+          "count": 6,
+          "mean": 1.10053515484,
+          "min": 1.10053515484,
+          "max": 1.10053515484,
+          "negative": 0,
+          "zero": 0,
+          "positive": 6
+        },
+        "spectral_node_heat": {
+          "count": 6,
+          "mean": 0.265168266887,
+          "min": 0.255269338693,
+          "max": 0.284966123275,
+          "negative": 0,
+          "zero": 0,
+          "positive": 6
+        },
+        "node_knill": {
+          "count": 6,
+          "mean": 0.333333333333,
+          "min": 0.333333333333,
+          "max": 0.333333333333,
+          "negative": 0,
+          "zero": 0,
+          "positive": 6
+        },
+        "node_clustering": {
+          "count": 6,
+          "mean": 0.333333333333,
+          "min": 0.333333333333,
+          "max": 0.333333333333,
+          "negative": 0,
+          "zero": 0,
+          "positive": 6
+        },
+        "edge_balanced_forman": {
+          "count": 12,
+          "mean": -5.0,
+          "min": -5.0,
+          "max": -5.0,
+          "negative": 12,
+          "zero": 0,
+          "positive": 0
+        },
+        "edge_lin_lu_yau": {
+          "count": 12,
+          "mean": -0.25,
+          "min": -0.25,
+          "max": -0.25,
+          "negative": 12,
+          "zero": 0,
+          "positive": 0
+        },
+        "edge_multiscale_ricci": {
+          "count": 36,
+          "mean": -0.163888888889,
+          "min": -0.2,
+          "max": -0.125,
+          "negative": 36,
+          "zero": 0,
+          "positive": 0
+        },
+        "node_effective_resistance": {
+          "count": 6,
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 6
+        },
+        "node_menger": {
+          "count": 6,
+          "mean": 0.333333333333,
+          "min": 0.333333333333,
+          "max": 0.333333333333,
+          "negative": 0,
+          "zero": 0,
+          "positive": 6
+        },
+        "edge_wasserstein_exact": {
+          "count": 12,
+          "mean": 0.5,
+          "min": 0.5,
+          "max": 0.5,
+          "negative": 0,
+          "zero": 0,
+          "positive": 12
+        },
+        "node_spectral_heat_expansion": {
+          "count": 6,
+          "mean": 0.235294117647,
+          "min": 0.235294117647,
+          "max": 0.235294117647,
+          "negative": 0,
+          "zero": 0,
+          "positive": 6
+        },
+        "edge_coarse_ricci": {
+          "count": 12,
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 12
+        }
+      },
+      "reference": {
+        "reference_dataset_id": "complete_k6_minus_perfect_matching",
+        "ollivier_alpha_0_5_mean": 0.5,
+        "forman_1d_mean": -4.0,
+        "forman_augmented_mean": 2.0,
+        "delta_vs_canonical_ricci": 0.0,
+        "delta_vs_canonical_forman": 0.0
+      }
+    },
+    {
+      "id": "ni_ma_karate_club_extended",
+      "match_kind": "paper_identical",
+      "dataset_id": "karate_club_graph",
+      "graph": {
+        "directed": false,
+        "node_count": 34,
+        "edge_count": 77
+      },
+      "omitted_families": [
+        "node_bakry"
+      ],
+      "claim": {
+        "mean_forman_edge": -11.272727272727,
+        "mean_ricci_edge": 0.07215007215,
+        "positive_ricci_share": 0.649350649351,
+        "negative_forman_share": 1.0,
+        "split_accuracy": 0.941176470588
+      },
+      "metadata": {
+        "exact_status": "NumericOnly",
+        "certification_status": "NotRequested",
+        "degraded_from": null,
+        "degradation_reason": null
+      },
+      "combinatorial": {
+        "connected_components": 1,
+        "biconnected_components": 4,
+        "articulation_points": 2,
+        "bridges": 2,
+        "max_core": 4,
+        "triangle_motifs": 44,
+        "wedge_motifs": 511,
+        "cycle4_motifs": 145,
+        "quotient_nodes": 4,
+        "quotient_edges": 4,
+        "certificate_count": 20
+      },
+      "battery": {
+        "edge_forman": {
+          "count": 77,
+          "mean": -11.272727272727,
+          "min": -24.0,
+          "max": -2.0,
+          "negative": 77,
+          "zero": 0,
+          "positive": 0
+        },
+        "edge_ricci": {
+          "count": 77,
+          "mean": 0.07215007215,
+          "min": -0.427083333333,
+          "max": 0.5,
+          "negative": 25,
+          "zero": 2,
+          "positive": 50
+        },
+        "edge_ricci_directed": null,
+        "edge_ricci_entropic": {
+          "count": 77,
+          "mean": 0.000193960035,
+          "min": -0.134131993297,
+          "max": 0.120168655936,
+          "negative": 5,
+          "zero": 66,
+          "positive": 6
+        },
+        "node_sectional": {
+          "count": 32,
+          "mean": -0.137831439394,
+          "min": -1.0,
+          "max": 0.5,
+          "negative": 18,
+          "zero": 4,
+          "positive": 10
+        },
+        "node_bakry": null,
+        "spectral_lambda2": 0.122350038082,
+        "spectral_cut_sign": {
+          "negative": 15,
+          "zero": 0,
+          "positive": 19
+        },
+        "spectral_local_lambda2": {
+          "count": 34,
+          "mean": 0.031762762264,
+          "min": 0.0,
+          "max": 0.514610440494,
+          "negative": 0,
+          "zero": 31,
+          "positive": 3
+        },
+        "spectral_node_heat": {
+          "count": 34,
+          "mean": 0.174630650646,
+          "min": 0.06983589709,
+          "max": 0.290987146307,
+          "negative": 0,
+          "zero": 0,
+          "positive": 34
+        },
+        "node_knill": {
+          "count": 34,
+          "mean": -0.294117647059,
+          "min": -2.833333333333,
+          "max": 0.5,
+          "negative": 16,
+          "zero": 4,
+          "positive": 14
+        },
+        "node_clustering": {
+          "count": 34,
+          "mean": 0.459031491384,
+          "min": 0.0,
+          "max": 1.0,
+          "negative": 0,
+          "zero": 10,
+          "positive": 24
+        },
+        "edge_balanced_forman": {
+          "count": 77,
+          "mean": -15.090909090909,
+          "min": -32.0,
+          "max": 0.0,
+          "negative": 74,
+          "zero": 3,
+          "positive": 0
+        },
+        "edge_lin_lu_yau": {
+          "count": 77,
+          "mean": -0.617082850115,
+          "min": -0.909090909091,
+          "max": -0.2,
+          "negative": 77,
+          "zero": 0,
+          "positive": 0
+        },
+        "edge_multiscale_ricci": {
+          "count": 231,
+          "mean": -0.404532090631,
+          "min": -0.727272727273,
+          "max": -0.1,
+          "negative": 231,
+          "zero": 0,
+          "positive": 0
+        },
+        "node_effective_resistance": {
+          "count": 34,
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 34
+        },
+        "node_menger": {
+          "count": 34,
+          "mean": 0.303921568627,
+          "min": 0.0,
+          "max": 0.333333333333,
+          "negative": 0,
+          "zero": 3,
+          "positive": 31
+        },
+        "edge_wasserstein_exact": {
+          "count": 77,
+          "mean": 0.173737373737,
+          "min": 0.0,
+          "max": 0.5625,
+          "negative": 0,
+          "zero": 12,
+          "positive": 65
+        },
+        "node_spectral_heat_expansion": {
+          "count": 34,
+          "mean": 0.121302336138,
+          "min": 0.058823529412,
+          "max": 0.25,
+          "negative": 0,
+          "zero": 0,
+          "positive": 34
+        },
+        "edge_coarse_ricci": {
+          "count": 77,
+          "mean": 0.748876802636,
+          "min": 0.30303030303,
+          "max": 1.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 77
+        }
+      },
+      "reference": {
+        "reference_dataset_id": "karate_club_graph",
+        "ollivier_alpha_0_5_mean": 0.07215007215,
+        "forman_1d_mean": -11.272727272727,
+        "forman_augmented_mean": -6.12987012987,
+        "delta_vs_canonical_ricci": -0.0,
+        "delta_vs_canonical_forman": 0.0
+      }
+    },
+    {
+      "id": "sreejith_powergraph_ieee118_extended",
+      "match_kind": "domain_analog",
+      "dataset_id": "powergraph_ieee118",
+      "graph": {
+        "directed": false,
+        "node_count": 118,
+        "edge_count": 214
+      },
+      "omitted_families": [
+        "node_bakry"
+      ],
+      "claim": {
+        "mean_forman_edge": -4.588785046729,
+        "mean_ricci_edge": -0.064237501854,
+        "positive_ricci_share": 0.406542056075,
+        "negative_forman_share": 0.957943925234,
+        "split_accuracy": null
+      },
+      "metadata": {
+        "exact_status": "NumericOnly",
+        "certification_status": "NotRequested",
+        "degraded_from": null,
+        "degradation_reason": null
+      },
+      "combinatorial": {
+        "connected_components": 1,
+        "biconnected_components": 7,
+        "articulation_points": 6,
+        "bridges": 5,
+        "max_core": 3,
+        "triangle_motifs": 51,
+        "wedge_motifs": 705,
+        "cycle4_motifs": 55,
+        "quotient_nodes": 7,
+        "quotient_edges": 7,
+        "certificate_count": 36
+      },
+      "battery": {
+        "edge_forman": {
+          "count": 214,
+          "mean": -4.588785046729,
+          "min": -13.0,
+          "max": 1.0,
+          "negative": 205,
+          "zero": 8,
+          "positive": 1
+        },
+        "edge_ricci": {
+          "count": 214,
+          "mean": -0.064237501854,
+          "min": -0.555555555556,
+          "max": 0.75,
+          "negative": 118,
+          "zero": 9,
+          "positive": 87
+        },
+        "edge_ricci_directed": null,
+        "edge_ricci_entropic": {
+          "count": 214,
+          "mean": -0.002912823714,
+          "min": -0.178337471969,
+          "max": 0.120168655936,
+          "negative": 33,
+          "zero": 146,
+          "positive": 35
+        },
+        "node_sectional": {
+          "count": 114,
+          "mean": -0.592888471178,
+          "min": -1.0,
+          "max": 0.5,
+          "negative": 96,
+          "zero": 11,
+          "positive": 7
+        },
+        "node_bakry": null,
+        "spectral_lambda2": 0.016301305554,
+        "spectral_cut_sign": {
+          "negative": 39,
+          "zero": 0,
+          "positive": 79
+        },
+        "spectral_local_lambda2": {
+          "count": 118,
+          "mean": 0.03065406051,
+          "min": 0.0,
+          "max": 1.0,
+          "negative": 0,
+          "zero": 101,
+          "positive": 17
+        },
+        "spectral_node_heat": {
+          "count": 118,
+          "mean": 0.068268141176,
+          "min": 0.015384974323,
+          "max": 0.189730020923,
+          "negative": 0,
+          "zero": 0,
+          "positive": 118
+        },
+        "node_knill": {
+          "count": 118,
+          "mean": -0.389830508475,
+          "min": -2.166666666667,
+          "max": 0.5,
+          "negative": 76,
+          "zero": 20,
+          "positive": 22
+        },
+        "node_clustering": {
+          "count": 118,
+          "mean": 0.737792574657,
+          "min": 0.0,
+          "max": 1.0,
+          "negative": 0,
+          "zero": 7,
+          "positive": 111
+        },
+        "edge_balanced_forman": {
+          "count": 214,
+          "mean": -2.901869158879,
+          "min": -13.0,
+          "max": 3.0,
+          "negative": 174,
+          "zero": 17,
+          "positive": 23
+        },
+        "edge_lin_lu_yau": {
+          "count": 214,
+          "mean": -0.581916959102,
+          "min": -0.857142857143,
+          "max": 0.0,
+          "negative": 211,
+          "zero": 3,
+          "positive": 0
+        },
+        "edge_multiscale_ricci": {
+          "count": 642,
+          "mean": -0.381478895411,
+          "min": -0.685714285714,
+          "max": 0.0,
+          "negative": 633,
+          "zero": 9,
+          "positive": 0
+        },
+        "node_effective_resistance": {
+          "count": 118,
+          "mean": 1.0,
+          "min": 1.0,
+          "max": 1.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 118
+        },
+        "node_menger": {
+          "count": 118,
+          "mean": 0.234463276836,
+          "min": 0.0,
+          "max": 0.333333333333,
+          "negative": 0,
+          "zero": 35,
+          "positive": 83
+        },
+        "edge_wasserstein_exact": {
+          "count": 214,
+          "mean": 0.140058967512,
+          "min": 0.0,
+          "max": 0.75,
+          "negative": 0,
+          "zero": 89,
+          "positive": 125
+        },
+        "node_spectral_heat_expansion": {
+          "count": 118,
+          "mean": 0.22509942282,
+          "min": 0.15,
+          "max": 0.4,
+          "negative": 0,
+          "zero": 0,
+          "positive": 118
+        },
+        "edge_coarse_ricci": {
+          "count": 214,
+          "mean": 0.534154319423,
+          "min": 0.25,
+          "max": 1.0,
+          "negative": 0,
+          "zero": 0,
+          "positive": 214
+        }
+      },
+      "reference": {
+        "reference_dataset_id": "powergraph_ieee118_operational",
+        "ollivier_alpha_0_5_mean": -0.064237501854,
+        "forman_1d_mean": -4.588785046729,
+        "forman_augmented_mean": -2.443925233645,
+        "delta_vs_canonical_ricci": 0.0,
+        "delta_vs_canonical_forman": -0.0
+      }
+    }
+  ]
+}

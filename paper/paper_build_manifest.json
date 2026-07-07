@@ -1,0 +1,40 @@
+{
+  "project": "Decliv Atlas",
+  "paper_title": "Decliv Atlas Paper Draft / Borrador de Paper Decliv Atlas",
+  "author": "Diego Armando Alfaro Reséndiz",
+  "build_machine": "cdvlaink-SER",
+  "build_user": "cdvlaink",
+  "build_date_utc": "2026-07-06",
+  "freeze_status": "locked",
+  "note": "Machine identity and artifact hashes are frozen for the publication release.",
+  "artifacts": [
+    {
+      "path": "docs/paper/decliv_atlas_paper_draft.md",
+      "sha256": "7e946b21347cd803e9b3877c20d17ef8158df0209a9a78e742bf66b157a2900f"
+    },
+    {
+      "path": "docs/paper/decliv_atlas_paper_manuscript.tex",
+      "sha256": "b7e1be238a6183e065817d234787fce9f3ff15a1f0efd5b8e30899aab88b71b6"
+    },
+    {
+      "path": "docs/paper/decliv_atlas_paper_manuscript.pdf",
+      "sha256": "106dfc52003b2f9bfea0bb1a5c440228a51791521a4466ce873129093c14443f"
+    },
+    {
+      "path": "docs/paper/decliv_atlas_paper_draft.docx",
+      "sha256": "294e5d886c13037ce0401f8077770160f30aeeaf03639e4961ff370b802fedc0"
+    },
+    {
+      "path": "docs/paper/figures/comparison_front.png",
+      "sha256": "62618930982fb9f8e78acf1ba282d38c079145fb2cdf43f137beb9d855e48978"
+    },
+    {
+      "path": "docs/paper/figures/structural_anatomy.png",
+      "sha256": "aeac0ea58b1b8e058ac44de19a8baf1dffd71ddef54d75260f4738a0638a0ed7"
+    },
+    {
+      "path": "docs/paper/figures/publication_pipeline.png",
+      "sha256": "12bc6c5dfee9484e109253140a4618f064ec49866b3795f16faaaff852227d58"
+    }
+  ]
+}

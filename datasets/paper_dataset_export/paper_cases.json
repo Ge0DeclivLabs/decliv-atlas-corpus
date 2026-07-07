@@ -1,0 +1,79 @@
+{
+  "version": 1,
+  "cases": [
+    {
+      "id": "jost_liu_triangle_overlap",
+      "paper_title": "Ollivier's Ricci curvature, local clustering and curvature dimension inequalities on graphs",
+      "source_url": "https://arxiv.org/abs/1103.4037",
+      "match_kind": "theoretical_case",
+      "local_datasets": [
+        "triangle_undirected_unit",
+        "triangle_summary_exact",
+        "dense_near_clique"
+      ],
+      "families": ["ricci"],
+      "comparison_rule": "triangle-rich cases should preserve nonnegative or higher Ricci than path, bridge, or star cases",
+      "admissible_claims": [
+        "sign_consistency",
+        "relative_ordering",
+        "summary_observables_compute_alignment"
+      ]
+    },
+    {
+      "id": "asai_yamada_complete_minus_edges",
+      "paper_title": "Ollivier Ricci curvature on graphs obtained by removing edges from complete graphs",
+      "source_url": "https://arxiv.org/abs/2605.30830",
+      "match_kind": "theoretical_case",
+      "local_datasets": [
+        "triangle_undirected_unit",
+        "dense_near_clique",
+        "complete_k4_minus_edge",
+        "complete_k5_minus_two_adjacent_edges",
+        "complete_k5_minus_edge",
+        "complete_k6_minus_perfect_matching"
+      ],
+      "families": ["ricci"],
+      "comparison_rule": "clique-like local patterns with many triangles should stay zero or positive in Ollivier-style curvature expectations",
+      "admissible_claims": [
+        "sign_consistency",
+        "triangle_density_alignment"
+      ]
+    },
+    {
+      "id": "ni_ma_karate_club",
+      "paper_title": "Community Detection on Networks with Ricci Flow / A modified Ricci flow on arbitrary weighted graph",
+      "source_url": [
+        "https://arxiv.org/abs/1907.03993",
+        "https://arxiv.org/abs/2408.09435"
+      ],
+      "match_kind": "paper_identical",
+      "local_datasets": [
+        "karate_club_graph"
+      ],
+      "families": ["ricci", "forman", "combinatorial"],
+      "comparison_rule": "the local dataset matches the 34-node, 77-edge karate club benchmark used as a community-structure case",
+      "admissible_claims": [
+        "component_count",
+        "structural_certificates",
+        "bridge_and_boundary_ranking",
+        "community-separation signal"
+      ]
+    },
+    {
+      "id": "sreejith_power_grid_domain_analog",
+      "paper_title": "Forman curvature for complex networks",
+      "source_url": "https://arxiv.org/abs/1603.00386",
+      "match_kind": "domain_analog",
+      "local_datasets": [
+        "powergraph_ieee118"
+      ],
+      "families": ["forman"],
+      "comparison_rule": "the local power-grid case can support domain-level qualitative checks but not numeric reproduction of the 4941-node western US power grid dataset",
+      "admissible_claims": [
+        "predominantly_negative_forman",
+        "fragility_readout",
+        "public_surface_stability"
+      ]
+    }
+  ]
+}

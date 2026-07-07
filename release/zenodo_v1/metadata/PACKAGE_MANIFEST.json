@@ -1,0 +1,218 @@
+{
+  "project": "Decliv Atlas",
+  "release": "zenodo_v1",
+  "author": "Diego Armando Alfaro Reséndiz",
+  "build_machine": "cdvlaink-SER",
+  "build_user": "cdvlaink",
+  "freeze_status": "locked",
+  "artifacts": [
+    {
+      "path": "README.md",
+      "sha256": "b149722aeeef75b1382097a17d010784e1121526820151bb197b5bba88b59aa0"
+    },
+    {
+      "path": "datasets/paper_dataset_export/EXPORT_MANIFEST.json",
+      "sha256": "e2c2be511b150ce4148b09d1f1039d83d5a2211f37926383caa3011b3116168a"
+    },
+    {
+      "path": "datasets/paper_dataset_export/external/karate_club/graph.json",
+      "sha256": "763e606bdd3f7e88f0ee7bd54aa7f45fe496f701673ffb5646183debb9a8e6e1"
+    },
+    {
+      "path": "datasets/paper_dataset_export/external/powergraph_ieee118/operational_topology_graph.json",
+      "sha256": "6cf5ffe535fce6ac2f04058780efb541082c99c7564f35fd01ba807c0b62ee6d"
+    },
+    {
+      "path": "datasets/paper_dataset_export/paper_cases.json",
+      "sha256": "c249c24223dc7c76219c2462a7e59909d1888ba4529a60009860f2c6107396bf"
+    },
+    {
+      "path": "datasets/paper_dataset_export/paper_exact.json",
+      "sha256": "b6bb7eaa4e6db373d54125165354e5a1d7df44d978dd85ea72c422ed6ed6aea2"
+    },
+    {
+      "path": "datasets/paper_dataset_export/summary_observables.json",
+      "sha256": "5dcf9fa94591d09b82952c0135472a6cc40a085fe8d475d0773d3c8a743c3466"
+    },
+    {
+      "path": "metadata/CITATION.cff",
+      "sha256": "f7dbfc7e860a8ac2a2f610ca30bf9e2a00172e7aa07cca0c4401f2aab739f626"
+    },
+    {
+      "path": "metadata/RELEASE_SCOPE.md",
+      "sha256": "cd5e58bf0913e80241333219d296f93eeda9519e875d4df6b320154f95f200ef"
+    },
+    {
+      "path": "paper/README.md",
+      "sha256": "d5d25f2da1c8cf5aaeecc94b4744748bd02e8f21ff62f0a40e8f831bd0edb195"
+    },
+    {
+      "path": "paper/decliv_atlas_demo_brief.md",
+      "sha256": "16bd327cf5f1bb0884d0a8c99dd6f4a3fc548c180eaf75cce1d08bab6542a2a2"
+    },
+    {
+      "path": "paper/decliv_atlas_paper_domain_analog_powergraph_ieee118.md",
+      "sha256": "e2eb6910a9800c76a0567e9c0be39343cedf820e752c86c215fc1be82071c4c7"
+    },
+    {
+      "path": "paper/decliv_atlas_paper_draft.docx",
+      "sha256": "294e5d886c13037ce0401f8077770160f30aeeaf03639e4961ff370b802fedc0"
+    },
+    {
+      "path": "paper/decliv_atlas_paper_draft.md",
+      "sha256": "7e946b21347cd803e9b3877c20d17ef8158df0209a9a78e742bf66b157a2900f"
+    },
+    {
+      "path": "paper/decliv_atlas_paper_extended_battery_reference.csv",
+      "sha256": "e14ad3593e35a5830910b5c88b9c448bc3f17a267abddcdec4a380778c216a6f"
+    },
+    {
+      "path": "paper/decliv_atlas_paper_extended_battery_report.md",
+      "sha256": "cd73e8768a20eae5fb6a1a8a3e6cbce5b22b8d90f70ac847cbb3e260888b3add"
+    },
+    {
+      "path": "paper/decliv_atlas_paper_extended_battery_summary.csv",
+      "sha256": "2798e481c0733c65b9409ab9570edee17a795f03eb686a1bb67bfa9d949391db"
+    },
+    {
+      "path": "paper/decliv_atlas_paper_extended_battery_tables.md",
+      "sha256": "ed62c96b2cd9f25bfdeab562394c3214f4594fa52fe48bd73c5810b9386a0b17"
+    },
+    {
+      "path": "paper/decliv_atlas_paper_formalization.md",
+      "sha256": "904c57c05a3d5df733b2d8e88b923d3c4fafdb407ead0a778ec3134ad436939a"
+    },
+    {
+      "path": "paper/decliv_atlas_paper_identical_karate_club.md",
+      "sha256": "04755aed2805a843161fdd8eb91043d08b69764e3393879313eec77a47744598"
+    },
+    {
+      "path": "paper/decliv_atlas_paper_manuscript.pdf",
+      "sha256": "106dfc52003b2f9bfea0bb1a5c440228a51791521a4466ce873129093c14443f"
+    },
+    {
+      "path": "paper/decliv_atlas_paper_manuscript.tex",
+      "sha256": "b7e1be238a6183e065817d234787fce9f3ff15a1f0efd5b8e30899aab88b71b6"
+    },
+    {
+      "path": "paper/decliv_atlas_paper_references.bib",
+      "sha256": "a515acce8006bacd27ef21b3966ab644e814367ef1ef0bc735d8a98850831eb4"
+    },
+    {
+      "path": "paper/decliv_atlas_paper_reproduction_report.md",
+      "sha256": "bcf8411c5846898a2256f35be77af2a42a45b1b04262aab75f9795dda029cdb9"
+    },
+    {
+      "path": "paper/decliv_atlas_paper_tables_only.txt",
+      "sha256": "0f7622a98ea2b69fed7d0ff32aea02640cba1743264bcb9402de1a84511c009d"
+    },
+    {
+      "path": "paper/decliv_atlas_paper_text_only.txt",
+      "sha256": "725cf0d02701ba98d39f792507e2be8d56cb5e225ad5aa73b43d4c63bdbe5aac"
+    },
+    {
+      "path": "paper/decliv_atlas_paper_working_bibliography.md",
+      "sha256": "78f94790ef75d6c26377a67ad736b64942df1662d757e680599ae8066fdd5a02"
+    },
+    {
+      "path": "paper/decliv_atlas_publication_pack.md",
+      "sha256": "9bbe5d71d5cbfa28e0afd89faf70298d5dd54c6176494a47fc2e46498986bc8a"
+    },
+    {
+      "path": "paper/decliv_atlas_related_work.md",
+      "sha256": "64237190fc7b5c363434bbe35a0f2d22b4f3c5c690913ffa57add19491f6fef1"
+    },
+    {
+      "path": "paper/decliv_atlas_whitepaper.md",
+      "sha256": "6c4fabc726d8c0303aa41e2d3c5e36b91d28dd8e5880ea897dc8235e7391fea7"
+    },
+    {
+      "path": "paper/figures/README.md",
+      "sha256": "3e311cdb86b18c75e24c3a250bf4f70a601e6fbb29a14609e2f47f1f6cf089be"
+    },
+    {
+      "path": "paper/figures/comparison_front.png",
+      "sha256": "62618930982fb9f8e78acf1ba282d38c079145fb2cdf43f137beb9d855e48978"
+    },
+    {
+      "path": "paper/figures/comparison_front.svg",
+      "sha256": "7da0d73e05d6b8bda43a54849798e7f77c3ecb75fdc15523f057eaaf9c3548cf"
+    },
+    {
+      "path": "paper/figures/publication_pipeline.png",
+      "sha256": "12bc6c5dfee9484e109253140a4618f064ec49866b3795f16faaaff852227d58"
+    },
+    {
+      "path": "paper/figures/publication_pipeline.svg",
+      "sha256": "d4aa9dc04fe234bae9f0a96b2a1c9ff3b74bcec078cbfe7a941c502cea32603e"
+    },
+    {
+      "path": "paper/figures/structural_anatomy.png",
+      "sha256": "aeac0ea58b1b8e058ac44de19a8baf1dffd71ddef54d75260f4738a0638a0ed7"
+    },
+    {
+      "path": "paper/figures/structural_anatomy.svg",
+      "sha256": "441197067ad83e03223b9f96a0408e70151bed907d75d0e9011282e28ff2cb22"
+    },
+    {
+      "path": "paper/graphricci_reference.json",
+      "sha256": "c004103d2d457884cb5cc1ca4b762e2e3831ad6d760c54abbf98c92d8ea28f20"
+    },
+    {
+      "path": "paper/graphricci_reference.md",
+      "sha256": "eaec3334c5aab748fc01c7bb5e28eaa4dab43e738138ba9c53750cd14e167cd8"
+    },
+    {
+      "path": "paper/paper_build_manifest.json",
+      "sha256": "78d3b48cbe63ab7181e8f931e737b20d8d0b3634db3f619f013478509b6d80dd"
+    },
+    {
+      "path": "paper/paper_cases.json",
+      "sha256": "c249c24223dc7c76219c2462a7e59909d1888ba4529a60009860f2c6107396bf"
+    },
+    {
+      "path": "paper/paper_extended_battery.json",
+      "sha256": "d9f50b4ede3d4468eabbbfc966674b41b27334cc11e2ef5b01375be86bf1392a"
+    },
+    {
+      "path": "results/RESEARCH_RESULTS.md",
+      "sha256": "3d04fe02878c52776e9bc1e5c42022a54eb3a3212383a4967771b4137440604e"
+    },
+    {
+      "path": "results/graphricci_reference.json",
+      "sha256": "c004103d2d457884cb5cc1ca4b762e2e3831ad6d760c54abbf98c92d8ea28f20"
+    },
+    {
+      "path": "results/paper_build_manifest.json",
+      "sha256": "aded82ad6dd1e2e4dfad05c24a191c813e33634de1296e5948e1ac6c46c06cfc"
+    },
+    {
+      "path": "results/paper_cases.json",
+      "sha256": "c249c24223dc7c76219c2462a7e59909d1888ba4529a60009860f2c6107396bf"
+    },
+    {
+      "path": "results/paper_extended_battery.json",
+      "sha256": "d9f50b4ede3d4468eabbbfc966674b41b27334cc11e2ef5b01375be86bf1392a"
+    },
+    {
+      "path": "results/paper_extended_battery_reference.csv",
+      "sha256": "e14ad3593e35a5830910b5c88b9c448bc3f17a267abddcdec4a380778c216a6f"
+    },
+    {
+      "path": "results/paper_extended_battery_report.md",
+      "sha256": "cd73e8768a20eae5fb6a1a8a3e6cbce5b22b8d90f70ac847cbb3e260888b3add"
+    },
+    {
+      "path": "results/paper_extended_battery_summary.csv",
+      "sha256": "2798e481c0733c65b9409ab9570edee17a795f03eb686a1bb67bfa9d949391db"
+    },
+    {
+      "path": "results/paper_reproduction_report.md",
+      "sha256": "bcf8411c5846898a2256f35be77af2a42a45b1b04262aab75f9795dda029cdb9"
+    },
+    {
+      "path": "results/publication_pack.md",
+      "sha256": "9bbe5d71d5cbfa28e0afd89faf70298d5dd54c6176494a47fc2e46498986bc8a"
+    }
+  ]
+}

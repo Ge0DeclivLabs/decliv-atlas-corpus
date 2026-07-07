@@ -1,0 +1,40 @@
+{
+  "id": "powergraph_ieee118",
+  "name": "PowerGraph IEEE118",
+  "category": "external_public",
+  "source": {
+    "article": "PowerGraph",
+    "figshare_article_id": 22820534,
+    "doi": "10.6084/m9.figshare.22820534.v5",
+    "url": "https://figshare.com/articles/dataset/PowerGraph/22820534"
+  },
+  "node_count": 118,
+  "edge_count": 476,
+  "directed": true,
+  "graph_file": "graph.json",
+  "exact_graph_file": "exact_graph.json",
+  "exact_topology_graph_file": "exact_topology_graph.json",
+  "operational_topology_graph_file": "operational_topology_graph.json",
+  "raw_export_file": "raw_export.json",
+  "signed_attribute_derivation": "raw_export.json -> graph.json full directed and operational_topology_graph.json via decliv-atlas-core/examples/powergraph_ieee118_signed_attributes.rs",
+  "weight_source": "first_published_edge_attribute",
+  "expected_surface": [
+    "analysis/run",
+    "curvature/compute",
+    "research/inspect"
+  ],
+  "expected_plan_behavior": "allow_or_exact_within_public_limits",
+  "expected_exactness": "numeric_or_exact_only_if_plan_allows",
+  "expected_fields": [
+    "summary",
+    "observables",
+    "structure",
+    "directed_flow"
+  ],
+  "expected_invariants": [
+    "directed_topology_preserved",
+    "public_weight_view_is_deterministic",
+    "raw_attributes_preserved_in_sidecar"
+  ],
+  "notes": "Derived from the PowerGraph IEEE118 PF/OPF dataset. The contract-compatible graph uses the first published edge attribute as weight, the exact view normalizes arista weights to 1.0, the exact topology view also removes self-loops and duplicate arcs, the operational topology view projects unique undirected edges, the signed attribute route supports both the full raw directed 476-record view and the operational projection, and the raw sidecar preserves the full published attribute vector."
+}

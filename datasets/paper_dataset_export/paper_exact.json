@@ -1,0 +1,147 @@
+{
+  "category": "paper_exact",
+  "datasets": [
+    {
+      "id": "complete_k4_minus_edge",
+      "name": "Complete K4 minus one edge",
+      "graph": {
+        "directed": false,
+        "nodes": [
+          { "id": 1, "weight": 1.0 },
+          { "id": 2, "weight": 1.0 },
+          { "id": 3, "weight": 1.0 },
+          { "id": 4, "weight": 1.0 }
+        ],
+        "edges": [
+          { "u": 1, "v": 2, "weight": 1.0 },
+          { "u": 1, "v": 3, "weight": 1.0 },
+          { "u": 1, "v": 4, "weight": 1.0 },
+          { "u": 2, "v": 3, "weight": 1.0 },
+          { "u": 2, "v": 4, "weight": 1.0 }
+        ]
+      },
+      "expected_surface": ["curvature/compute", "curvature/summary", "research/inspect"],
+      "expected_plan_behavior": "allow",
+      "expected_degradation": "none",
+      "expected_exactness": "exact_or_rational",
+      "expected_fields": ["Ricci", "Forman", "motifs", "combinatorial"],
+      "expected_invariants": [
+        "positive_or_nonnegative_ricci",
+        "triangle_density_visible",
+        "finite_values"
+      ],
+      "notes": "Theorem-level near-clique case for complete-minus-edge paper comparisons."
+    },
+    {
+      "id": "complete_k5_minus_two_adjacent_edges",
+      "name": "Complete K5 minus two adjacent edges",
+      "graph": {
+        "directed": false,
+        "nodes": [
+          { "id": 1, "weight": 1.0 },
+          { "id": 2, "weight": 1.0 },
+          { "id": 3, "weight": 1.0 },
+          { "id": 4, "weight": 1.0 },
+          { "id": 5, "weight": 1.0 }
+        ],
+        "edges": [
+          { "u": 1, "v": 3, "weight": 1.0 },
+          { "u": 1, "v": 4, "weight": 1.0 },
+          { "u": 1, "v": 5, "weight": 1.0 },
+          { "u": 2, "v": 3, "weight": 1.0 },
+          { "u": 2, "v": 4, "weight": 1.0 },
+          { "u": 2, "v": 5, "weight": 1.0 },
+          { "u": 3, "v": 4, "weight": 1.0 },
+          { "u": 3, "v": 5, "weight": 1.0 }
+        ]
+      },
+      "expected_surface": ["curvature/compute", "curvature/summary", "research/inspect"],
+      "expected_plan_behavior": "allow",
+      "expected_degradation": "none_or_minor",
+      "expected_exactness": "exact_or_rational",
+      "expected_fields": ["Ricci", "Forman", "motifs", "combinatorial", "spectral"],
+      "expected_invariants": [
+        "positive_or_nonnegative_ricci",
+        "triangle_density_visible",
+        "finite_values"
+      ],
+      "notes": "Theorem-level dense case with controlled triangle loss for complete-graph edge-removal comparisons."
+    },
+    {
+      "id": "complete_k5_minus_edge",
+      "name": "Complete K5 minus one edge",
+      "graph": {
+        "directed": false,
+        "nodes": [
+          { "id": 1, "weight": 1.0 },
+          { "id": 2, "weight": 1.0 },
+          { "id": 3, "weight": 1.0 },
+          { "id": 4, "weight": 1.0 },
+          { "id": 5, "weight": 1.0 }
+        ],
+        "edges": [
+          { "u": 1, "v": 2, "weight": 1.0 },
+          { "u": 1, "v": 3, "weight": 1.0 },
+          { "u": 1, "v": 4, "weight": 1.0 },
+          { "u": 1, "v": 5, "weight": 1.0 },
+          { "u": 2, "v": 3, "weight": 1.0 },
+          { "u": 2, "v": 4, "weight": 1.0 },
+          { "u": 2, "v": 5, "weight": 1.0 },
+          { "u": 3, "v": 4, "weight": 1.0 },
+          { "u": 3, "v": 5, "weight": 1.0 }
+        ]
+      },
+      "expected_surface": ["curvature/compute", "curvature/summary", "research/inspect"],
+      "expected_plan_behavior": "allow",
+      "expected_degradation": "none_or_minor",
+      "expected_exactness": "exact_or_rational",
+      "expected_fields": ["Ricci", "Forman", "motifs", "combinatorial", "spectral"],
+      "expected_invariants": [
+        "positive_or_nonnegative_ricci",
+        "triangle_density_visible",
+        "finite_values"
+      ],
+      "notes": "Near-clique theorem-level case with minimal edge loss on K5."
+    },
+    {
+      "id": "complete_k6_minus_perfect_matching",
+      "name": "Complete K6 minus perfect matching",
+      "graph": {
+        "directed": false,
+        "nodes": [
+          { "id": 1, "weight": 1.0 },
+          { "id": 2, "weight": 1.0 },
+          { "id": 3, "weight": 1.0 },
+          { "id": 4, "weight": 1.0 },
+          { "id": 5, "weight": 1.0 },
+          { "id": 6, "weight": 1.0 }
+        ],
+        "edges": [
+          { "u": 1, "v": 3, "weight": 1.0 },
+          { "u": 1, "v": 4, "weight": 1.0 },
+          { "u": 1, "v": 5, "weight": 1.0 },
+          { "u": 1, "v": 6, "weight": 1.0 },
+          { "u": 2, "v": 3, "weight": 1.0 },
+          { "u": 2, "v": 4, "weight": 1.0 },
+          { "u": 2, "v": 5, "weight": 1.0 },
+          { "u": 2, "v": 6, "weight": 1.0 },
+          { "u": 3, "v": 5, "weight": 1.0 },
+          { "u": 3, "v": 6, "weight": 1.0 },
+          { "u": 4, "v": 5, "weight": 1.0 },
+          { "u": 4, "v": 6, "weight": 1.0 }
+        ]
+      },
+      "expected_surface": ["curvature/compute", "curvature/summary", "research/inspect"],
+      "expected_plan_behavior": "allow",
+      "expected_degradation": "none_or_minor",
+      "expected_exactness": "exact_or_rational",
+      "expected_fields": ["Ricci", "Forman", "motifs", "combinatorial", "spectral"],
+      "expected_invariants": [
+        "dense_structure_preserved",
+        "triangle_density_visible",
+        "finite_values"
+      ],
+      "notes": "Dense theorem-level case with distributed edge removal over K6."
+    }
+  ]
+}

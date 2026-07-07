@@ -1,0 +1,28 @@
+{
+  "project": "Decliv Atlas",
+  "paper_title": "Decliv Atlas Paper Draft / Borrador de Paper Decliv Atlas",
+  "author": "Diego Armando Alfaro Reséndiz",
+  "build_machine": "cdvlaink-SER",
+  "build_user": "cdvlaink",
+  "build_date_utc": "2026-07-06",
+  "freeze_status": "pending",
+  "note": "Machine identity is tracked in the build manifest rather than in the public citation metadata.",
+  "artifacts": [
+    {
+      "path": "docs/paper/decliv_atlas_paper_draft.md",
+      "sha256": null
+    },
+    {
+      "path": "docs/paper/decliv_atlas_paper_manuscript.tex",
+      "sha256": null
+    },
+    {
+      "path": "docs/paper/decliv_atlas_paper_manuscript.pdf",
+      "sha256": null
+    },
+    {
+      "path": "docs/paper/decliv_atlas_paper_draft.docx",
+      "sha256": null
+    }
+  ]
+}

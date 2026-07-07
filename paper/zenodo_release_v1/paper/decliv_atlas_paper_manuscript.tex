@@ -1,0 +1,67 @@
+\documentclass[11pt]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[english,spanish]{babel}
+\usepackage{geometry}
+\usepackage{longtable}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage{enumitem}
+
+\geometry{margin=1in}
+
+\title{Decliv Atlas: reproducción de benchmarks de curvatura y geometría estructural extendida sobre grafos\\\large Decliv Atlas: Curvature Benchmark Reproduction and Extended Structural Geometry on Graphs}
+\author{Diego Armando Alfaro Reséndiz}
+\date{\today}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Este manuscrito presenta un corpus de resultados geométricos sobre grafos que une un frente reproducible de contraste con una extensión estructural y geométrica sobre los mismos casos. Sobre benchmarks teóricos, casos idénticos de referencia y casos análogos de dominio, las magnitudes comparables de Ollivier-Ricci y Forman 1D conservan consistencia empírica cuando existen datasets y formulaciones alineables. Sobre esos mismos grafos, el corpus amplía el campo observable con variantes entrópicas, balanceadas y multiescala, señales espectrales, resistencia efectiva, curvatura de Menger y anatomía estructural. El marco interpretativo se apoya en una semántica explícita de evidencia, con regímenes de cálculo, omisiones y degradaciones declaradas.
+\end{abstract}
+
+\section{Introducción}
+El estudio geométrico de grafos ha dejado una literatura amplia y fértil, pero también dispersa. Este trabajo organiza un corpus en el que la comparación reproducible y la extensión geométrica no compiten entre sí, sino que se sostienen mutuamente sobre los mismos grafos. El objetivo no es exhibir una colección de capacidades, sino presentar resultados con continuidad documental, legibilidad geométrica y semántica explícita de evidencia.
+
+\section{Corpus de casos y criterio de comparabilidad}
+El corpus reúne tres familias de casos: casos teóricos de referencia, casos idénticos de referencia y casos análogos de dominio. Un resultado se considera directamente comparable cuando concurren, en la medida de lo posible, coincidencia de dataset, formulación alineable y agregación sin ambigüedad relevante. En el corpus actual, el núcleo comparable recae sobre Ollivier-Ricci y Forman 1D.
+
+\section{Frente reproducible de contraste}
+El frente comparable efectivo reúne nueve casos. En todos ellos, los promedios de Ollivier-Ricci y Forman 1D reproducen los valores congelados de referencia dentro del umbral del experimento. Esta coincidencia no es solamente numérica; también conserva legibilidad geométrica al pasar de grafos mínimos a redes operativas no triviales.
+
+\subsection*{Tabla de contraste principal}
+\begin{longtable}{lllllll}
+\toprule
+Caso & Ricci ref. & Ricci obt. & $\Delta$ Ricci & Forman ref. & Forman obt. & $\Delta$ Forman \\
+\midrule
+\endhead
+triangle & 0.750000 & 0.750000 & 0.0 & 0.000000 & 0.000000 & 0.0 \\
+bridge & 0.142857 & 0.142857 & 0.0 & 0.285714 & 0.285714 & 0.0 \\
+dense & 0.477083 & 0.477083 & 0.0 & -4.166667 & -4.166667 & 0.0 \\
+k4-e & 0.533333 & 0.533333 & 0.0 & -1.200000 & -1.200000 & 0.0 \\
+k5-2e & 0.500000 & 0.500000 & 0.0 & -2.500000 & -2.500000 & 0.0 \\
+k5-e & 0.541667 & 0.541667 & 0.0 & -3.333333 & -3.333333 & 0.0 \\
+k6-pm & 0.500000 & 0.500000 & 0.0 & -4.000000 & -4.000000 & 0.0 \\
+karate & 0.072150 & 0.072150 & 0.0 & -11.272727 & -11.272727 & 0.0 \\
+ieee118 & -0.064238 & -0.064238 & 0.0 & -4.588785 & -4.588785 & 0.0 \\
+\bottomrule
+\end{longtable}
+
+\section{Extensión geométrica y estructural}
+Una vez fijado el frente comparable, la observación se prolonga sobre los mismos grafos hacia familias adicionales: Ricci entrópica, Forman balanceada, Lin-Lu-Yau, Ricci multiescala y coarse, $\lambda_2$, $\lambda_2$ local, heat, resistencia efectiva, Menger, Knill, clustering y anatomía estructural mediante puentes, articulaciones, componentes biconexas, core, motivos y grafos cociente. La ganancia principal aparece cuando estas familias se leen juntas: la cifra aislada sugiere, pero la constelación de observables comienza a explicar.
+
+\section{Semántica de evidencia}
+El corpus no debe leerse como una superficie homogénea. Algunas magnitudes pertenecen al frente comparable; otras son extensión documentada; otras funcionan como derivados integrados. La lectura depende de una semántica explícita de evidencia que registra régimen de cálculo, trazabilidad, omisiones efectivas y degradaciones declaradas. En el corpus actual, por ejemplo, \texttt{node\_bakry} permanece omitida en \texttt{karate\_club\_graph} y \texttt{powergraph\_ieee118}; esa ausencia se documenta y forma parte del resultado.
+
+\section{Discusión}
+La principal consecuencia metodológica es que un corpus geométrico puede ser fuerte sin fingir uniformidad total. La solidez proviene aquí de la articulación entre comparación reproducible, extensión documentada y alcance interpretativo explícito. Primero se fija continuidad donde la comparación es legítima; después se amplía el campo observable sin perder el hilo del caso.
+
+\section{Conclusiones}
+El valor principal del corpus no reside solo en reproducir un subconjunto comparable de resultados ni solo en ampliar el inventario geométrico disponible. Reside en articular ambos planos sobre los mismos casos sin confundir sus alcances. Esa forma de organización deja los resultados listos para lectura comparativa, discusión académica y extensión posterior.
+
+\bibliographystyle{plain}
+\bibliography{decliv-atlas_paper_references}
+
+\end{document}

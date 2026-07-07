@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="Decliv Atlas publication pipeline">
+  <defs>
+    <linearGradient id="bg3" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0a1017"/>
+      <stop offset="100%" stop-color="#05070a"/>
+    </linearGradient>
+    <style>
+      .t { font: 600 18px 'IBM Plex Sans', Arial, sans-serif; fill: #eef4f8; }
+      .s { font: 400 14px 'IBM Plex Sans', Arial, sans-serif; fill: #97a4b3; }
+      .box { fill: rgba(255,255,255,.03); stroke: rgba(255,255,255,.12); stroke-width: 1.2; rx: 18; }
+      .arrow { stroke: #68d4ff; stroke-width: 4; fill: none; marker-end: url(#m); }
+    </style>
+    <marker id="m" markerWidth="12" markerHeight="12" refX="10" refY="6" orient="auto">
+      <path d="M0,0 L12,6 L0,12 z" fill="#68d4ff"/>
+    </marker>
+  </defs>
+  <rect width="1280" height="420" fill="url(#bg3)"/>
+  <text x="56" y="58" class="t">Publication pipeline</text>
+  <text x="56" y="84" class="s">Frozen artifacts -> comparison tables -> figures -> related work -> public package</text>
+
+  <rect class="box" x="56" y="150" width="190" height="120"/>
+  <text x="84" y="190" class="t">Frozen corpus</text>
+  <text x="84" y="218" class="s">tables, datasets, baselines</text>
+
+  <rect class="box" x="300" y="150" width="190" height="120"/>
+  <text x="326" y="190" class="t">Compare</text>
+  <text x="326" y="218" class="s">external fronts and deltas</text>
+
+  <rect class="box" x="544" y="150" width="190" height="120"/>
+  <text x="570" y="190" class="t">Figures</text>
+  <text x="570" y="218" class="s">SVG charts from frozen data</text>
+
+  <rect class="box" x="788" y="150" width="190" height="120"/>
+  <text x="814" y="190" class="t">Related work</text>
+  <text x="814" y="218" class="s">stable bibliography framing</text>
+
+  <rect class="box" x="1032" y="150" width="190" height="120"/>
+  <text x="1058" y="190" class="t">Public pack</text>
+  <text x="1058" y="218" class="s">paper, demo, site, schemas</text>
+
+  <path class="arrow" d="M246 210 L292 210"/>
+  <path class="arrow" d="M490 210 L536 210"/>
+  <path class="arrow" d="M734 210 L780 210"/>
+  <path class="arrow" d="M978 210 L1024 210"/>
+</svg>

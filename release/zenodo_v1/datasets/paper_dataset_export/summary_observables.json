@@ -1,0 +1,170 @@
+{
+  "category": "summary_observables",
+  "datasets": [
+    {
+      "id": "triangle_summary_exact",
+      "name": "Triangle summary exact",
+      "graph": {
+        "directed": false,
+        "nodes": [
+          { "id": 1, "weight": 1.0 },
+          { "id": 2, "weight": 1.0 },
+          { "id": 3, "weight": 1.0 }
+        ],
+        "edges": [
+          { "u": 1, "v": 2, "weight": 1.0 },
+          { "u": 2, "v": 3, "weight": 1.0 },
+          { "u": 1, "v": 3, "weight": 1.0 }
+        ]
+      },
+      "expected_surface": ["analysis/run", "curvature/summary", "curvature/observables"],
+      "expected_plan_behavior": "allow",
+      "expected_degradation": "none",
+      "expected_exactness": "exact_or_rational",
+      "expected_fields": ["summary", "observables", "Forman", "Ricci"],
+      "expected_invariants": [
+        "finite_values",
+        "summary_matches_observables"
+      ],
+      "notes": "Golden baseline for summary and observables alignment."
+    },
+    {
+      "id": "bridge_graph_medium",
+      "name": "Bridge graph medium",
+      "graph": {
+        "directed": false,
+        "nodes": [
+          { "id": 1, "weight": 1.0 },
+          { "id": 2, "weight": 1.0 },
+          { "id": 3, "weight": 1.0 },
+          { "id": 4, "weight": 1.0 },
+          { "id": 5, "weight": 1.0 },
+          { "id": 6, "weight": 1.0 },
+          { "id": 7, "weight": 1.0 },
+          { "id": 8, "weight": 1.0 }
+        ],
+        "edges": [
+          { "u": 1, "v": 2, "weight": 1.0 },
+          { "u": 2, "v": 3, "weight": 1.0 },
+          { "u": 3, "v": 4, "weight": 1.0 },
+          { "u": 5, "v": 6, "weight": 1.0 },
+          { "u": 6, "v": 7, "weight": 1.0 },
+          { "u": 7, "v": 8, "weight": 1.0 },
+          { "u": 4, "v": 5, "weight": 1.0 }
+        ]
+      },
+      "expected_surface": ["analysis/run", "curvature/summary", "curvature/observables"],
+      "expected_plan_behavior": "allow",
+      "expected_degradation": "maybe_partial_fields",
+      "expected_exactness": "proxy_or_derived_allowed",
+      "expected_fields": ["summary", "observables", "bridge", "bottleneck"],
+      "expected_invariants": [
+        "bridge_visible",
+        "two_pockets"
+      ],
+      "notes": "Medium bridge case for family comparison."
+    },
+    {
+      "id": "branch_summary_medium",
+      "name": "Branch summary medium",
+      "graph": {
+        "directed": false,
+        "nodes": [
+          { "id": 1, "weight": 1.0 },
+          { "id": 2, "weight": 1.0 },
+          { "id": 3, "weight": 1.0 },
+          { "id": 4, "weight": 1.0 },
+          { "id": 5, "weight": 1.0 },
+          { "id": 6, "weight": 1.0 }
+        ],
+        "edges": [
+          { "u": 1, "v": 2, "weight": 1.0 },
+          { "u": 2, "v": 3, "weight": 1.0 },
+          { "u": 2, "v": 4, "weight": 1.0 },
+          { "u": 4, "v": 5, "weight": 1.0 },
+          { "u": 5, "v": 6, "weight": 1.0 }
+        ]
+      },
+      "expected_surface": ["analysis/run", "curvature/summary", "curvature/observables"],
+      "expected_plan_behavior": "allow",
+      "expected_degradation": "maybe_partial_fields",
+      "expected_exactness": "proxy_or_derived_allowed",
+      "expected_fields": ["summary", "observables", "branch", "bottleneck"],
+      "expected_invariants": [
+        "branch_and_chain_visible",
+        "finite_values"
+      ],
+      "notes": "Medium undirected branch case for summary and observables."
+    },
+    {
+      "id": "dense_cluster_summary",
+      "name": "Dense cluster summary",
+      "graph": {
+        "directed": false,
+        "nodes": [
+          { "id": 1, "weight": 1.0 },
+          { "id": 2, "weight": 1.0 },
+          { "id": 3, "weight": 1.0 },
+          { "id": 4, "weight": 1.0 },
+          { "id": 5, "weight": 1.0 },
+          { "id": 6, "weight": 1.0 }
+        ],
+        "edges": [
+          { "u": 1, "v": 2, "weight": 1.0 },
+          { "u": 1, "v": 3, "weight": 1.0 },
+          { "u": 1, "v": 4, "weight": 1.0 },
+          { "u": 1, "v": 5, "weight": 1.0 },
+          { "u": 2, "v": 3, "weight": 1.0 },
+          { "u": 2, "v": 4, "weight": 1.0 },
+          { "u": 2, "v": 5, "weight": 1.0 },
+          { "u": 3, "v": 4, "weight": 1.0 },
+          { "u": 3, "v": 6, "weight": 1.0 },
+          { "u": 4, "v": 5, "weight": 1.0 },
+          { "u": 4, "v": 6, "weight": 1.0 },
+          { "u": 5, "v": 6, "weight": 1.0 }
+        ]
+      },
+      "expected_surface": ["analysis/run", "curvature/summary", "curvature/observables"],
+      "expected_plan_behavior": "allow",
+      "expected_degradation": "none_or_minor",
+      "expected_exactness": "proxy_or_derived_allowed",
+      "expected_fields": ["summary", "observables", "statistics", "contrast"],
+      "expected_invariants": [
+        "dense_structure",
+        "low_contrast_expected"
+      ],
+      "notes": "Dense medium case for aggregated summaries."
+    },
+    {
+      "id": "disconnected_summary_policy",
+      "name": "Disconnected summary policy",
+      "graph": {
+        "directed": false,
+        "nodes": [
+          { "id": 1, "weight": 1.0 },
+          { "id": 2, "weight": 1.0 },
+          { "id": 3, "weight": 1.0 },
+          { "id": 4, "weight": 1.0 },
+          { "id": 5, "weight": 1.0 },
+          { "id": 6, "weight": 1.0 }
+        ],
+        "edges": [
+          { "u": 1, "v": 2, "weight": 1.0 },
+          { "u": 2, "v": 3, "weight": 1.0 },
+          { "u": 4, "v": 5, "weight": 1.0 },
+          { "u": 5, "v": 6, "weight": 1.0 }
+        ]
+      },
+      "expected_surface": ["analysis/run", "curvature/summary", "curvature/observables", "curvature/audit"],
+      "expected_plan_behavior": "allow_or_degrade",
+      "expected_degradation": "explicit_rejection_or_degradation",
+      "expected_exactness": "label_must_be_explicit",
+      "expected_fields": ["summary", "observables", "component_awareness", "audit_metadata"],
+      "expected_invariants": [
+        "two_components",
+        "no_fake_global_closure"
+      ],
+      "notes": "Policy-sensitive disconnected medium case."
+    }
+  ]
+}

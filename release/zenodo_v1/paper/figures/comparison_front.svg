@@ -1,0 +1,103 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-label="Decliv Atlas comparison front">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#081019"/>
+      <stop offset="100%" stop-color="#05070a"/>
+    </linearGradient>
+    <linearGradient id="ricci" x1="0" x2="1">
+      <stop offset="0%" stop-color="#68d4ff"/>
+      <stop offset="100%" stop-color="#8a7cff"/>
+    </linearGradient>
+    <linearGradient id="forman" x1="0" x2="1">
+      <stop offset="0%" stop-color="#ff9b6a"/>
+      <stop offset="100%" stop-color="#ff5f7a"/>
+    </linearGradient>
+    <style>
+      .t { font: 500 18px 'IBM Plex Sans', Arial, sans-serif; fill: #eef4f8; }
+      .s { font: 400 13px 'IBM Plex Sans', Arial, sans-serif; fill: #97a4b3; }
+      .m { font: 500 14px 'IBM Plex Mono', monospace; fill: #dce7f2; }
+      .axis { stroke: rgba(255,255,255,.18); stroke-width: 1; }
+      .grid { stroke: rgba(255,255,255,.08); stroke-width: 1; }
+      .case { font: 600 12px 'IBM Plex Sans', Arial, sans-serif; fill: #eef4f8; }
+    </style>
+  </defs>
+  <rect width="1280" height="760" fill="url(#bg)"/>
+  <text x="56" y="58" class="t">Decliv Atlas paper front</text>
+  <text x="56" y="84" class="s">Comparable Ricci/Forman alignment plus the extended structural corpus over the same cases.</text>
+
+  <g transform="translate(70 120)">
+    <text x="0" y="-22" class="t" font-size="20">Ricci mean</text>
+    <line x1="0" y1="480" x2="540" y2="480" class="axis"/>
+    <line x1="0" y1="0" x2="0" y2="480" class="axis"/>
+    <g>
+      <line x1="0" y1="400" x2="540" y2="400" class="grid"/>
+      <line x1="0" y1="320" x2="540" y2="320" class="grid"/>
+      <line x1="0" y1="240" x2="540" y2="240" class="grid"/>
+      <line x1="0" y1="160" x2="540" y2="160" class="grid"/>
+      <line x1="0" y1="80" x2="540" y2="80" class="grid"/>
+    </g>
+    <g>
+      <rect x="18" y="80" width="38" height="400" rx="8" fill="rgba(104,212,255,.06)"/>
+      <rect x="78" y="365" width="38" height="115" rx="8" fill="url(#ricci)"/>
+      <rect x="138" y="209" width="38" height="271" rx="8" fill="url(#ricci)"/>
+      <rect x="198" y="120" width="38" height="360" rx="8" fill="url(#ricci)"/>
+      <rect x="258" y="107" width="38" height="373" rx="8" fill="url(#ricci)"/>
+      <rect x="318" y="112" width="38" height="368" rx="8" fill="url(#ricci)"/>
+      <rect x="378" y="105" width="38" height="375" rx="8" fill="url(#ricci)"/>
+      <rect x="438" y="112" width="38" height="368" rx="8" fill="url(#ricci)"/>
+      <rect x="498" y="442" width="38" height="38" rx="8" fill="url(#ricci)"/>
+    </g>
+    <g class="case">
+      <text x="-6" y="506">triangle</text>
+      <text x="58" y="506">bridge</text>
+      <text x="116" y="506">dense</text>
+      <text x="172" y="506">k4-e</text>
+      <text x="226" y="506">k5-2e</text>
+      <text x="286" y="506">k5-e</text>
+      <text x="334" y="506">k6-m</text>
+      <text x="389" y="506">karate</text>
+      <text x="452" y="506">power</text>
+    </g>
+    <text x="6" y="445" class="s">0.0</text>
+    <text x="6" y="70" class="s">0.8</text>
+  </g>
+
+  <g transform="translate(670 120)">
+    <text x="0" y="-22" class="t" font-size="20">Forman mean</text>
+    <line x1="0" y1="480" x2="540" y2="480" class="axis"/>
+    <line x1="0" y1="0" x2="0" y2="480" class="axis"/>
+    <g>
+      <line x1="0" y1="400" x2="540" y2="400" class="grid"/>
+      <line x1="0" y1="320" x2="540" y2="320" class="grid"/>
+      <line x1="0" y1="240" x2="540" y2="240" class="grid"/>
+      <line x1="0" y1="160" x2="540" y2="160" class="grid"/>
+      <line x1="0" y1="80" x2="540" y2="80" class="grid"/>
+    </g>
+    <g>
+      <rect x="18" y="240" width="38" height="240" rx="8" fill="rgba(255,255,255,.04)"/>
+      <rect x="78" y="270" width="38" height="210" rx="8" fill="url(#forman)"/>
+      <rect x="138" y="70" width="38" height="410" rx="8" fill="url(#forman)"/>
+      <rect x="198" y="370" width="38" height="110" rx="8" fill="url(#forman)"/>
+      <rect x="258" y="300" width="38" height="180" rx="8" fill="url(#forman)"/>
+      <rect x="318" y="280" width="38" height="200" rx="8" fill="url(#forman)"/>
+      <rect x="378" y="240" width="38" height="240" rx="8" fill="url(#forman)"/>
+      <rect x="438" y="0" width="38" height="480" rx="8" fill="url(#forman)"/>
+      <rect x="498" y="216" width="38" height="264" rx="8" fill="url(#forman)"/>
+    </g>
+    <g class="case">
+      <text x="-6" y="506">triangle</text>
+      <text x="58" y="506">bridge</text>
+      <text x="116" y="506">dense</text>
+      <text x="172" y="506">k4-e</text>
+      <text x="226" y="506">k5-2e</text>
+      <text x="286" y="506">k5-e</text>
+      <text x="334" y="506">k6-m</text>
+      <text x="389" y="506">karate</text>
+      <text x="452" y="506">power</text>
+    </g>
+    <text x="6" y="445" class="s">0.0</text>
+    <text x="6" y="70" class="s">-12.0</text>
+  </g>
+
+  <text x="56" y="692" class="m">Ricci: positive on clique-like controls, near zero on triangle, negative on power grid. Forman: increasingly negative as structural tension rises.</text>
+</svg>

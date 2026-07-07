@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="760" viewBox="0 0 1280 760" role="img" aria-label="Decliv Atlas structural anatomy">
+  <defs>
+    <linearGradient id="bg2" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0%" stop-color="#0b1118"/>
+      <stop offset="100%" stop-color="#040507"/>
+    </linearGradient>
+    <style>
+      .t { font: 500 18px 'IBM Plex Sans', Arial, sans-serif; fill: #eef4f8; }
+      .s { font: 400 14px 'IBM Plex Sans', Arial, sans-serif; fill: #97a4b3; }
+      .m { font: 500 14px 'IBM Plex Mono', monospace; fill: #dce7f2; }
+      .box { fill: rgba(255,255,255,.03); stroke: rgba(255,255,255,.12); stroke-width: 1.2; rx: 18; }
+      .pill { fill: rgba(104,212,255,.12); stroke: rgba(104,212,255,.35); stroke-width: 1; rx: 999; }
+    </style>
+  </defs>
+  <rect width="1280" height="760" fill="url(#bg2)"/>
+  <text x="56" y="58" class="t">Structural anatomy extracted from the frozen corpus</text>
+  <text x="56" y="84" class="s">Bridges, articulations, biconnected blocks, motifs, cores and quotient compression over the same graphs.</text>
+
+  <g transform="translate(60 130)">
+    <rect class="box" x="0" y="0" width="360" height="160"/>
+    <text x="24" y="36" class="t" font-size="20">bridge_graph_medium</text>
+    <text x="24" y="72" class="m">7 bridges</text>
+    <text x="24" y="100" class="m">6 articulation points</text>
+    <text x="24" y="128" class="m">7 biconnected components</text>
+    <rect class="pill" x="210" y="26" width="120" height="32"/>
+    <text x="232" y="48" class="s">fragility</text>
+  </g>
+
+  <g transform="translate(460 130)">
+    <rect class="box" x="0" y="0" width="360" height="160"/>
+    <text x="24" y="36" class="t" font-size="20">dense_cluster_summary</text>
+    <text x="24" y="72" class="m">0 bridges</text>
+    <text x="24" y="100" class="m">0 articulation points</text>
+    <text x="24" y="128" class="m">max core = 3</text>
+    <rect class="pill" x="210" y="26" width="120" height="32"/>
+    <text x="232" y="48" class="s">closure</text>
+  </g>
+
+  <g transform="translate(860 130)">
+    <rect class="box" x="0" y="0" width="360" height="160"/>
+    <text x="24" y="36" class="t" font-size="20">karate_club_graph</text>
+    <text x="24" y="72" class="m">2 bridges</text>
+    <text x="24" y="100" class="m">44 triangle motifs</text>
+    <text x="24" y="128" class="m">4 biconnected components</text>
+    <rect class="pill" x="210" y="26" width="120" height="32"/>
+    <text x="232" y="48" class="s">community</text>
+  </g>
+
+  <g transform="translate(60 340)">
+    <rect class="box" x="0" y="0" width="1160" height="280"/>
+    <text x="24" y="36" class="t" font-size="20">Corpus-wide structural summary</text>
+    <g transform="translate(24 70)">
+      <text x="0" y="0" class="m">triangle_summary_exact</text><rect x="220" y="-18" width="60" height="24" fill="#68d4ff"/><text x="292" y="0" class="s">1 triangle, 0 bridges</text>
+      <text x="0" y="40" class="m">bridge_graph_medium</text><rect x="220" y="22" width="300" height="24" fill="#ff9b6a"/><text x="532" y="40" class="s">7 bridges, 6 articulations</text>
+      <text x="0" y="80" class="m">dense_cluster_summary</text><rect x="220" y="62" width="110" height="24" fill="#8a7cff"/><text x="344" y="80" class="s">9 triangles, 16 4-cycles</text>
+      <text x="0" y="120" class="m">karate_club_graph</text><rect x="220" y="102" width="180" height="24" fill="#68d4ff"/><text x="416" y="120" class="s">44 triangles, 2 bridges</text>
+      <text x="0" y="160" class="m">powergraph_ieee118</text><rect x="220" y="142" width="260" height="24" fill="#ff5f7a"/><text x="496" y="160" class="s">51 triangles, 5 bridges, low λ2</text>
+    </g>
+  </g>
+</svg>
