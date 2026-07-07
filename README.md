@@ -2,6 +2,8 @@
 
 Root folder for the public paper corpus, frozen datasets, and publication results.
 
+License: Creative Commons Attribution 4.0 International (CC BY 4.0).
+
 Official publication package:
 
 - `release/zenodo_v1/`
