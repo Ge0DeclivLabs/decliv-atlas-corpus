@@ -1,0 +1,23 @@
+{
+  "schema_version": "decliv.corpus-engine-binding.v1",
+  "engine_api_version": "public-v1",
+  "execution_protocol_version": "decliv.execution-protocol.v1",
+  "role": "immutable-input-provider",
+  "mutation_policy": "never-write-engine-results-into-frozen-release-paths",
+  "public_analysis_endpoint": "/v1/analysis/run",
+  "durable_analysis_endpoint": "/v1/analyses",
+  "authentication_header": "X-API-Key",
+  "graph_bindings": [
+    {
+      "dataset_id": "karate_club_graph",
+      "path": "datasets/paper_dataset_export/external/karate_club/graph.json",
+      "wire_type": "GeometryGraph"
+    },
+    {
+      "dataset_id": "powergraph_ieee118",
+      "path": "datasets/paper_dataset_export/external/powergraph_ieee118/operational_topology_graph.json",
+      "wire_type": "GeometryGraph"
+    }
+  ],
+  "result_target": "external-run-directory"
+}

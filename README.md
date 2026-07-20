@@ -46,3 +46,9 @@ el motor de ejecución.
 - `datasets/`: frozen public dataset exports used by the paper.
 - `results/`: summary tables, manifests, reports, and frozen outputs.
 - `release/`: frozen release packages and checksums for Zenodo/GitHub archiving.
+- `integration/`: non-release bindings from immutable graph inputs to the current engine API.
+
+The integration binding never changes the identity of a published dataset or
+promotes a live engine result into the frozen corpus. See
+`integration/engine.connection.json` for the current public API and protocol
+versions.
