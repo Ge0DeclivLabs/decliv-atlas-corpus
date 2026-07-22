@@ -52,3 +52,11 @@ The integration binding never changes the identity of a published dataset or
 promotes a live engine result into the frozen corpus. See
 `integration/engine.connection.json` for the current public API and protocol
 versions.
+
+## External datasets and runtime demonstrations
+
+Large third-party datasets are not silently copied into this frozen corpus. Complete GridKit Europe and North America topologies are consumed from their published sources by the engine's incremental ingestion boundary and may be persisted as canonical CSR with provenance. Their durable execution artifacts and Graphistry publication metadata belong to the engine/console demonstration flow, not to the paper snapshot.
+
+LANL's multi-source cyber-security events are an intended temporal-workload evaluation source. They are not bundled here and no completed LANL result is claimed. Any future frozen derivative must include an explicit source manifest, license and attribution review, transformation provenance, checksums and a release-specific dataset identity before it can enter this repository.
+
+This distinction is deliberate: the corpus preserves immutable public evidence, while the engine owns workload classification and computation and the console owns external visualization transport.
