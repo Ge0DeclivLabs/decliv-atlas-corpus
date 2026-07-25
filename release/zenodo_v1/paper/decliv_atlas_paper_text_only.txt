@@ -1,19 +1,7 @@
-Decliv Atlas Paper Draft / Borrador de Paper Decliv Atlas
-
-Autor / Author. Diego Armando Alfaro Reséndiz
-
-Title / Título
-
-ES. Decliv Atlas: reproducción de benchmarks de curvatura y geometría
-estructural extendida sobre grafos
-ES. Subtítulo. Un corpus reproducible para contraste con casos de
-referencia y una extensión geométrica documentada sobre los mismos
-grafos
-
-EN. Decliv Atlas: Curvature Benchmark Reproduction and Extended Structural
-Geometry on Graphs
-EN. Subtitle. A reproducible corpus for reference-case comparison and a
-documented geometric extension over the same graphs
+Título en español. Decliv Atlas: reproducción de benchmarks de curvatura
+y geometría estructural extendida sobre grafos Subtítulo. Un corpus
+reproducible para contraste con casos de referencia y una extensión
+geométrica documentada
 
 Resumen / Abstract
 
@@ -202,11 +190,11 @@ contraste. En el corpus actual, el caso más representativo de este grupo
 es karate_club_graph [R3, R4, R7]. El tercer tipo corresponde a casos
 análogos de dominio, donde el interés principal no es la coincidencia
 exacta con una instancia de referencia puramente teórica, sino la
-posibilidad de contrastar resultados geométricos sobre redes reales o
-cuasi-reales con estructura no trivial. En esta categoría situamos
-powergraph_ieee118, que ofrece un caso operativo con heterogeneidad
-local y jerarquía estructural; aquí el contraste es de dominio, no de
-reproducción literal [R5, A4].
+posibilidad de contrastar resultados geométricos sobre modelos de redes
+eléctricas con estructura no trivial. En esta categoría situamos
+powergraph_ieee118, una topología de benchmark derivada del dataset
+público PowerGraph; aquí el contraste es de dominio, no una reproducción
+literal de una red operativa ni de su estado eléctrico [R5, A4].
 
 EN. The corpus assembled in this work brings together three types of
 cases. The first corresponds to theoretical reference cases, constructed
@@ -221,10 +209,11 @@ corpus, the most representative case in this group is karate_club_graph
 [R3, R4, R7]. The third type corresponds to domain-analog cases, where
 the main interest is not exact coincidence with a purely theoretical
 reference instance, but the possibility of contrasting geometric results
-on real or quasi-real networks with nontrivial structure. In this
-category we place powergraph_ieee118, which provides an operational case
-with local heterogeneity and structural hierarchy; here the contrast is
-domain-level, not literal reproduction [R5, A4].
+on nontrivial power-system network models. In this category we place
+powergraph_ieee118, a benchmark topology derived from the public
+PowerGraph dataset; the comparison is domain-level and is not presented
+as a literal reproduction of an operating grid or its electrical state
+[R5, A4].
 
 2.2 Finalidad del corpus / Purpose of the corpus
 
@@ -450,13 +439,13 @@ reading
                                                                                          community
                                                                                          structure
 
-  sreejith_powergraph_ieee118_extended               negativo /        negativo /        red operativa
-                                                     negative          negative          frágil y
-                                                                                         heterogénea /
+  sreejith_powergraph_ieee118_extended               negativo /        negativo /        topología de
+                                                     negative          negative          benchmark frágil
+                                                                                         y heterogénea /
                                                                                          fragile and
                                                                                          heterogeneous
-                                                                                         operational
-                                                                                         network
+                                                                                         benchmark
+                                                                                         topology
   --------------------------------------------------------------------------------------------------------
 
 3.5 Casos destacados / Highlighted cases
@@ -637,8 +626,10 @@ profundidad de core sitúan la lectura en un entorno de comunidad densa
 pero no homogénea. En powergraph_ieee118, la negatividad media de
 ciertas magnitudes comparables se acompaña de una anatomía con puntos de
 corte, bloques estructurales y conectividad espectral baja, reforzando
-la lectura de una red operativa tensionada y heterogénea. La cifra
-aislada sugiere; la constelación de observables empieza a explicar.
+la lectura de una topología de benchmark heterogénea y estructuralmente
+vulnerable. Esta lectura es topológica y no constituye por sí sola una
+evaluación de estabilidad eléctrica. La cifra aislada sugiere; la
+constelación de observables empieza a explicar.
 
 EN. The main interpretive gain of the extension appears when geometric
 and structural families are read together rather than in isolation. In
@@ -650,9 +641,11 @@ signal, the abundance of triangles, and the depth of the core place
 geometric reading in an environment of dense but nonhomogeneous
 community structure. In powergraph_ieee118, the negative mean of certain
 comparable quantities is accompanied by an anatomy with cut points,
-structural blocks, and low spectral connectivity, reinforcing the
-reading of a tense and heterogeneous operational network. The isolated
-figure suggests; the observable constellation begins to explain.
+structural blocks, and low spectral connectivity, supporting a reading
+of a heterogeneous and structurally vulnerable benchmark topology. This
+is a topological reading and does not by itself constitute an
+electrical-stability assessment. The isolated figure suggests; the
+observable constellation begins to explain.
 
 5. Semántica de evidencia y alcance interpretativo / Evidence semantics and interpretive scope
 
@@ -936,7 +929,8 @@ Working references / Referencias de trabajo
 Artifact citations / Citas de artefactos
 
 - [A1] Frozen extended baseline: paper_extended_battery.json
-- [A2] Summary table artifact: paper_extended_battery_summary.csv
+- [A2] Summary table artifact:
+  decliv_atlas_paper_extended_battery_summary.csv
 - [A3] Reference alignment artifact:
-  paper_extended_battery_reference.csv
-- [A4] PowerGraph IEEE118 local dataset manifest: manifest.json
+  decliv_atlas_paper_extended_battery_reference.csv
+- [A4] PowerGraph IEEE118 dataset manifest: manifest.json

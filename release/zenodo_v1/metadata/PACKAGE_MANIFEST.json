@@ -1,22 +1,33 @@
 {
+  "schema_version": "decliv.release-package-manifest.v2",
   "project": "Decliv Atlas",
-  "release": "zenodo_v1",
+  "release": "v0.1.3",
   "author": "Diego Armando Alfaro Reséndiz",
-  "build_machine": "cdvlaink-SER",
-  "build_user": "cdvlaink",
   "freeze_status": "locked",
   "artifacts": [
     {
       "path": "README.md",
-      "sha256": "b149722aeeef75b1382097a17d010784e1121526820151bb197b5bba88b59aa0"
+      "sha256": "ef56921a2860cb0da3b4585d7bb6e1c765852a8d38656f214ba11dcacd03d01e"
+    },
+    {
+      "path": "datasets/README.md",
+      "sha256": "18eac56436c667286d4e164c0c6f3a67ff44ec69b6925ef1fd6416b14933b13f"
     },
     {
       "path": "datasets/paper_dataset_export/EXPORT_MANIFEST.json",
-      "sha256": "e2c2be511b150ce4148b09d1f1039d83d5a2211f37926383caa3011b3116168a"
+      "sha256": "bfd80b4b85b65ddaa3b309ec8aa2329e67645925951f518f3b8d37ba28ac2161"
     },
     {
       "path": "datasets/paper_dataset_export/external/karate_club/graph.json",
       "sha256": "763e606bdd3f7e88f0ee7bd54aa7f45fe496f701673ffb5646183debb9a8e6e1"
+    },
+    {
+      "path": "datasets/paper_dataset_export/external/karate_club/manifest.json",
+      "sha256": "56b93c5a53c27a499eccbf211fd95ba22dc2e383bf721ed230b1bc061b2009d2"
+    },
+    {
+      "path": "datasets/paper_dataset_export/external/powergraph_ieee118/manifest.json",
+      "sha256": "6413718dcd93b1ec2612e2efa269e0f844db474e58eb9cebb8b4b7be4f040726"
     },
     {
       "path": "datasets/paper_dataset_export/external/powergraph_ieee118/operational_topology_graph.json",
@@ -36,31 +47,31 @@
     },
     {
       "path": "metadata/CITATION.cff",
-      "sha256": "f7dbfc7e860a8ac2a2f610ca30bf9e2a00172e7aa07cca0c4401f2aab739f626"
+      "sha256": "0b80d17712dd5f64ec5d6bb5dd7b61a1c1ad295923157a455b28787395a69197"
     },
     {
       "path": "metadata/RELEASE_SCOPE.md",
-      "sha256": "cd5e58bf0913e80241333219d296f93eeda9519e875d4df6b320154f95f200ef"
+      "sha256": "6f3333f06f8e4767d1b13b4a6321f1582ff3ba58f6d23f69743ca1a0709bb610"
     },
     {
       "path": "paper/README.md",
-      "sha256": "d5d25f2da1c8cf5aaeecc94b4744748bd02e8f21ff62f0a40e8f831bd0edb195"
+      "sha256": "b1da70bc1923ec95d98746dedab4776ccc01c7f97e9ff8512381353b66c07945"
     },
     {
       "path": "paper/decliv_atlas_demo_brief.md",
-      "sha256": "16bd327cf5f1bb0884d0a8c99dd6f4a3fc548c180eaf75cce1d08bab6542a2a2"
+      "sha256": "1d9680e38e0a4adfbf91cc2321fad7183907541c226317228036ffeb68e3859d"
     },
     {
       "path": "paper/decliv_atlas_paper_domain_analog_powergraph_ieee118.md",
-      "sha256": "e2eb6910a9800c76a0567e9c0be39343cedf820e752c86c215fc1be82071c4c7"
+      "sha256": "bc4e485e2f88d7623f05f1b0e2fba898492b74437e4578792dcdbb4d9e176931"
     },
     {
       "path": "paper/decliv_atlas_paper_draft.docx",
-      "sha256": "294e5d886c13037ce0401f8077770160f30aeeaf03639e4961ff370b802fedc0"
+      "sha256": "6bab76bba714f7fc210fcdf542d384cb165c788d3278cc85e7966a8fff15e79b"
     },
     {
       "path": "paper/decliv_atlas_paper_draft.md",
-      "sha256": "7e946b21347cd803e9b3877c20d17ef8158df0209a9a78e742bf66b157a2900f"
+      "sha256": "aecae5b996fbfe9c1ab9f096a3442fb40e997f6eb8e708739a6cde3cdc65b01e"
     },
     {
       "path": "paper/decliv_atlas_paper_extended_battery_reference.csv",
@@ -68,7 +79,7 @@
     },
     {
       "path": "paper/decliv_atlas_paper_extended_battery_report.md",
-      "sha256": "cd73e8768a20eae5fb6a1a8a3e6cbce5b22b8d90f70ac847cbb3e260888b3add"
+      "sha256": "879d22d3f9bf06332be4ebb82cce877297d86062deaa58ec24ea3d5fb14cd9cd"
     },
     {
       "path": "paper/decliv_atlas_paper_extended_battery_summary.csv",
@@ -80,7 +91,7 @@
     },
     {
       "path": "paper/decliv_atlas_paper_formalization.md",
-      "sha256": "904c57c05a3d5df733b2d8e88b923d3c4fafdb407ead0a778ec3134ad436939a"
+      "sha256": "f2080a0e83221eeec330a79babce3bc095e65c765b78ca7164997dae517cd202"
     },
     {
       "path": "paper/decliv_atlas_paper_identical_karate_club.md",
@@ -88,19 +99,19 @@
     },
     {
       "path": "paper/decliv_atlas_paper_manuscript.pdf",
-      "sha256": "106dfc52003b2f9bfea0bb1a5c440228a51791521a4466ce873129093c14443f"
+      "sha256": "d113944a230b8bfa8bbfbaf0638a5045eca9f30e0ed1126bdb1636b209a9a913"
     },
     {
       "path": "paper/decliv_atlas_paper_manuscript.tex",
-      "sha256": "b7e1be238a6183e065817d234787fce9f3ff15a1f0efd5b8e30899aab88b71b6"
+      "sha256": "4e8535085e049cedcb0d735a76357347170f8bd479b8dd2c3bcfd638318d7958"
     },
     {
       "path": "paper/decliv_atlas_paper_references.bib",
-      "sha256": "a515acce8006bacd27ef21b3966ab644e814367ef1ef0bc735d8a98850831eb4"
+      "sha256": "8b3bce84c8a3d9757602a66fb68a87de2ce800e82dfd88c1cbd7ba41997fa7a7"
     },
     {
       "path": "paper/decliv_atlas_paper_reproduction_report.md",
-      "sha256": "bcf8411c5846898a2256f35be77af2a42a45b1b04262aab75f9795dda029cdb9"
+      "sha256": "86c38ab9a5bc6e01658c7e8ad7dc7cb5a2564452f8dda4b201fcc2356e1937e4"
     },
     {
       "path": "paper/decliv_atlas_paper_tables_only.txt",
@@ -108,15 +119,15 @@
     },
     {
       "path": "paper/decliv_atlas_paper_text_only.txt",
-      "sha256": "725cf0d02701ba98d39f792507e2be8d56cb5e225ad5aa73b43d4c63bdbe5aac"
+      "sha256": "c218033ac736d9c69457d48ce27143372f1b74df8c83aa9c60de9949069d396b"
     },
     {
       "path": "paper/decliv_atlas_paper_working_bibliography.md",
-      "sha256": "78f94790ef75d6c26377a67ad736b64942df1662d757e680599ae8066fdd5a02"
+      "sha256": "986c707f0dd248d88cb7a8944fb6e8c2af41b383153b7a87841db3dc313a6ef5"
     },
     {
       "path": "paper/decliv_atlas_publication_pack.md",
-      "sha256": "9bbe5d71d5cbfa28e0afd89faf70298d5dd54c6176494a47fc2e46498986bc8a"
+      "sha256": "67d9ea8b72e8f4ce1541d958c56116ce673bfa9e59de38a726fcbe576fd43e8d"
     },
     {
       "path": "paper/decliv_atlas_related_work.md",
@@ -124,7 +135,7 @@
     },
     {
       "path": "paper/decliv_atlas_whitepaper.md",
-      "sha256": "6c4fabc726d8c0303aa41e2d3c5e36b91d28dd8e5880ea897dc8235e7391fea7"
+      "sha256": "78ae55ec6eb9ce84d58e892e00f4d3857e5cde6f1d76e8cdccc1a51744d32122"
     },
     {
       "path": "paper/figures/README.md",
@@ -164,7 +175,7 @@
     },
     {
       "path": "paper/paper_build_manifest.json",
-      "sha256": "78d3b48cbe63ab7181e8f931e737b20d8d0b3634db3f619f013478509b6d80dd"
+      "sha256": "698aeb5e4b226ff3eb6ec798071595bd640fa95ac19c5097031763f6d63c3d08"
     },
     {
       "path": "paper/paper_cases.json",
@@ -176,7 +187,7 @@
     },
     {
       "path": "results/RESEARCH_RESULTS.md",
-      "sha256": "3d04fe02878c52776e9bc1e5c42022a54eb3a3212383a4967771b4137440604e"
+      "sha256": "9f0025dd10bc739b967728dd134ccadd088f2d26a703998c46d8169b2f309cb5"
     },
     {
       "path": "results/graphricci_reference.json",
@@ -184,7 +195,7 @@
     },
     {
       "path": "results/paper_build_manifest.json",
-      "sha256": "aded82ad6dd1e2e4dfad05c24a191c813e33634de1296e5948e1ac6c46c06cfc"
+      "sha256": "698aeb5e4b226ff3eb6ec798071595bd640fa95ac19c5097031763f6d63c3d08"
     },
     {
       "path": "results/paper_cases.json",
@@ -200,7 +211,7 @@
     },
     {
       "path": "results/paper_extended_battery_report.md",
-      "sha256": "cd73e8768a20eae5fb6a1a8a3e6cbce5b22b8d90f70ac847cbb3e260888b3add"
+      "sha256": "879d22d3f9bf06332be4ebb82cce877297d86062deaa58ec24ea3d5fb14cd9cd"
     },
     {
       "path": "results/paper_extended_battery_summary.csv",
@@ -208,11 +219,11 @@
     },
     {
       "path": "results/paper_reproduction_report.md",
-      "sha256": "bcf8411c5846898a2256f35be77af2a42a45b1b04262aab75f9795dda029cdb9"
+      "sha256": "86c38ab9a5bc6e01658c7e8ad7dc7cb5a2564452f8dda4b201fcc2356e1937e4"
     },
     {
       "path": "results/publication_pack.md",
-      "sha256": "9bbe5d71d5cbfa28e0afd89faf70298d5dd54c6176494a47fc2e46498986bc8a"
+      "sha256": "1dbc0eec1bd445f0038ae0fda9a01b22c1495dcc91bc9a8ce1d671e5d067778d"
     }
   ]
 }

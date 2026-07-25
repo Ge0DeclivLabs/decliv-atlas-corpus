@@ -2,8 +2,13 @@ cff-version: 1.2.0
 title: "Decliv Atlas Corpus"
 message: "If you use this corpus, please cite it using the metadata below."
 type: dataset
+version: 0.1.3
+date-released: 2026-07-25
+license: CC-BY-4.0
+repository-code: "https://github.com/Ge0DeclivLabs/decliv-atlas-corpus"
+url: "https://github.com/Ge0DeclivLabs/decliv-atlas-corpus/releases/tag/v0.1.3"
 authors:
-  - family-names: "Alfaro Resendiz"
+  - family-names: "Alfaro Reséndiz"
     given-names: "Diego Armando"
 abstract: >
   Public corpus for Decliv Atlas containing the frozen paper package, frozen

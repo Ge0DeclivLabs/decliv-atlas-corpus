@@ -1,28 +1,41 @@
 {
+  "schema_version": "decliv.paper-build-manifest.v2",
   "project": "Decliv Atlas",
-  "paper_title": "Decliv Atlas Paper Draft / Borrador de Paper Decliv Atlas",
+  "paper_title": "Decliv Atlas: Curvature Benchmark Reproduction and Extended Structural Geometry on Graphs",
   "author": "Diego Armando Alfaro Reséndiz",
-  "build_machine": "cdvlaink-SER",
-  "build_user": "cdvlaink",
-  "build_date_utc": "2026-07-06",
-  "freeze_status": "pending",
-  "note": "Machine identity is tracked in the build manifest rather than in the public citation metadata.",
+  "release": "v0.1.3",
+  "build_date_utc": "2026-07-25",
+  "source_date_epoch": 1784937600,
+  "freeze_status": "locked",
+  "note": "Repository-relative paths and SHA-256 hashes identify the canonical source and generated reading formats.",
   "artifacts": [
     {
-      "path": "docs/paper/decliv_atlas_paper_draft.md",
-      "sha256": null
+      "path": "paper/decliv_atlas_paper_draft.md",
+      "sha256": "aecae5b996fbfe9c1ab9f096a3442fb40e997f6eb8e708739a6cde3cdc65b01e"
     },
     {
-      "path": "docs/paper/decliv_atlas_paper_manuscript.tex",
-      "sha256": null
+      "path": "paper/decliv_atlas_paper_manuscript.tex",
+      "sha256": "4e8535085e049cedcb0d735a76357347170f8bd479b8dd2c3bcfd638318d7958"
     },
     {
-      "path": "docs/paper/decliv_atlas_paper_manuscript.pdf",
-      "sha256": null
+      "path": "paper/decliv_atlas_paper_manuscript.pdf",
+      "sha256": "d113944a230b8bfa8bbfbaf0638a5045eca9f30e0ed1126bdb1636b209a9a913"
     },
     {
-      "path": "docs/paper/decliv_atlas_paper_draft.docx",
-      "sha256": null
+      "path": "paper/decliv_atlas_paper_draft.docx",
+      "sha256": "6bab76bba714f7fc210fcdf542d384cb165c788d3278cc85e7966a8fff15e79b"
+    },
+    {
+      "path": "paper/figures/comparison_front.png",
+      "sha256": "62618930982fb9f8e78acf1ba282d38c079145fb2cdf43f137beb9d855e48978"
+    },
+    {
+      "path": "paper/figures/structural_anatomy.png",
+      "sha256": "aeac0ea58b1b8e058ac44de19a8baf1dffd71ddef54d75260f4738a0638a0ed7"
+    },
+    {
+      "path": "paper/figures/publication_pipeline.png",
+      "sha256": "12bc6c5dfee9484e109253140a4618f064ec49866b3795f16faaaff852227d58"
     }
   ]
 }

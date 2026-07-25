@@ -76,9 +76,9 @@ depender de semántica interna.
 
 **Artifacts / Artefactos**
 
-- `docs/validation/baselines/paper_extended_battery.json`
-- `docs/validation/reproductions/paper_extended_battery_summary.csv`
-- `docs/validation/reproductions/paper_extended_battery_reference.csv`
+- `paper/paper_extended_battery.json`
+- `paper/decliv_atlas_paper_extended_battery_summary.csv`
+- `paper/decliv_atlas_paper_extended_battery_reference.csv`
 
 **Point / Punto**
 

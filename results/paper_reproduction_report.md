@@ -12,13 +12,13 @@ Ahora hay dos capas:
 
 La fuente serializada de esta fase es:
 
-- `docs/validation/baselines/paper_extended_battery.json`
+- `paper/paper_extended_battery.json`
 
 Las tablas listas para escritura están en:
 
-- `docs/validation/reproductions/paper_extended_battery_summary.csv`
-- `docs/validation/reproductions/paper_extended_battery_reference.csv`
-- `docs/validation/reproductions/paper_extended_battery_tables.md`
+- `paper/decliv_atlas_paper_extended_battery_summary.csv`
+- `paper/decliv_atlas_paper_extended_battery_reference.csv`
+- `paper/decliv_atlas_paper_extended_battery_tables.md`
 
 ## Casos cerrados
 

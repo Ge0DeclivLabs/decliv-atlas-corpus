@@ -123,24 +123,24 @@ Es una capa de interpretación controlada sobre estructura relacional.
 **EN.**
 
 - serialized baseline:
-  `docs/validation/baselines/paper_extended_battery.json`
+  `paper/paper_extended_battery.json`
 - summary table:
-  `docs/validation/reproductions/paper_extended_battery_summary.csv`
+  `paper/decliv_atlas_paper_extended_battery_summary.csv`
 - external alignment:
-  `docs/validation/reproductions/paper_extended_battery_reference.csv`
+  `paper/decliv_atlas_paper_extended_battery_reference.csv`
 - technical draft:
-  `docs/validation/reproductions/decliv-atlas_paper_draft.md`
+  `paper/decliv_atlas_paper_draft.md`
 
 **ES.**
 
 - baseline serializada:
-  `docs/validation/baselines/paper_extended_battery.json`
+  `paper/paper_extended_battery.json`
 - tabla resumen:
-  `docs/validation/reproductions/paper_extended_battery_summary.csv`
+  `paper/decliv_atlas_paper_extended_battery_summary.csv`
 - alineación externa:
-  `docs/validation/reproductions/paper_extended_battery_reference.csv`
+  `paper/decliv_atlas_paper_extended_battery_reference.csv`
 - borrador técnico:
-  `docs/validation/reproductions/decliv-atlas_paper_draft.md`
+  `paper/decliv_atlas_paper_draft.md`
 
 ## Short commercial claim / Claim comercial corto
 

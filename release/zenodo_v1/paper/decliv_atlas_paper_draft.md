@@ -1,14 +1,22 @@
-# Decliv Atlas Paper Draft / Borrador de Paper Decliv Atlas
+---
+title: "Decliv Atlas: Curvature Benchmark Reproduction and Extended Structural Geometry on Graphs"
+subtitle: "A reproducible corpus for reference-case comparison and documented geometric extension"
+author: "Diego Armando Alfaro Reséndiz"
+date: "2026-07-25"
+lang: en
+documentclass: article
+fontsize: 10pt
+geometry:
+  - margin=20mm
+header-includes:
+  - |
+    ```{=latex}
+    \usepackage{pdflscape}
+    ```
+---
 
-**Autor / Author.** Diego Armando Alfaro Reséndiz
-
-## Title / Título
-
-**ES.** Decliv Atlas: reproducción de benchmarks de curvatura y geometría estructural extendida sobre grafos  
-**ES. Subtítulo.** Un corpus reproducible para contraste con casos de referencia y una extensión geométrica documentada sobre los mismos grafos
-
-**EN.** Decliv Atlas: Curvature Benchmark Reproduction and Extended Structural Geometry on Graphs  
-**EN. Subtitle.** A reproducible corpus for reference-case comparison and a documented geometric extension over the same graphs
+**Título en español.** Decliv Atlas: reproducción de benchmarks de curvatura y geometría estructural extendida sobre grafos<br>
+**Subtítulo.** Un corpus reproducible para contraste con casos de referencia y una extensión geométrica documentada
 
 ## Resumen / Abstract
 
@@ -42,9 +50,9 @@ Within this framework, the contributions of the work can be summarized in four p
 
 ### 2.1 Casos considerados / Considered cases
 
-**ES.** El corpus de este trabajo reúne tres tipos de casos. El primero corresponde a casos teóricos de referencia, construidos para observar comportamientos geométricos discretos bien identificables bajo variaciones controladas de conectividad, densidad local y estructura de ciclo [R1, R2]. En este grupo se incluyen grafos elementales como el triángulo, grafos tipo puente, clústeres densos y familias de grafos completos con aristas removidas. El segundo tipo corresponde a casos idénticos de referencia, es decir, grafos ampliamente usados en la literatura y disponibles en forma directamente reutilizable para contraste. En el corpus actual, el caso más representativo de este grupo es `karate_club_graph` [R3, R4, R7]. El tercer tipo corresponde a casos análogos de dominio, donde el interés principal no es la coincidencia exacta con una instancia de referencia puramente teórica, sino la posibilidad de contrastar resultados geométricos sobre redes reales o cuasi-reales con estructura no trivial. En esta categoría situamos `powergraph_ieee118`, que ofrece un caso operativo con heterogeneidad local y jerarquía estructural; aquí el contraste es de dominio, no de reproducción literal [R5, A4].
+**ES.** El corpus de este trabajo reúne tres tipos de casos. El primero corresponde a casos teóricos de referencia, construidos para observar comportamientos geométricos discretos bien identificables bajo variaciones controladas de conectividad, densidad local y estructura de ciclo [R1, R2]. En este grupo se incluyen grafos elementales como el triángulo, grafos tipo puente, clústeres densos y familias de grafos completos con aristas removidas. El segundo tipo corresponde a casos idénticos de referencia, es decir, grafos ampliamente usados en la literatura y disponibles en forma directamente reutilizable para contraste. En el corpus actual, el caso más representativo de este grupo es `karate_club_graph` [R3, R4, R7]. El tercer tipo corresponde a casos análogos de dominio, donde el interés principal no es la coincidencia exacta con una instancia de referencia puramente teórica, sino la posibilidad de contrastar resultados geométricos sobre modelos de redes eléctricas con estructura no trivial. En esta categoría situamos `powergraph_ieee118`, una topología de benchmark derivada del dataset público PowerGraph; aquí el contraste es de dominio, no una reproducción literal de una red operativa ni de su estado eléctrico [R5, A4].
 
-**EN.** The corpus assembled in this work brings together three types of cases. The first corresponds to theoretical reference cases, constructed to expose well-identifiable discrete geometric behaviors under controlled variations of connectivity, local density, and cycle structure [R1, R2]. This group includes elementary graphs such as the triangle, bridge-like graphs, dense clusters, and families of complete graphs with removed edges. The second type corresponds to identical reference cases, namely graphs that are widely used in the literature and available in a form directly reusable for comparison. In the current corpus, the most representative case in this group is `karate_club_graph` [R3, R4, R7]. The third type corresponds to domain-analog cases, where the main interest is not exact coincidence with a purely theoretical reference instance, but the possibility of contrasting geometric results on real or quasi-real networks with nontrivial structure. In this category we place `powergraph_ieee118`, which provides an operational case with local heterogeneity and structural hierarchy; here the contrast is domain-level, not literal reproduction [R5, A4].
+**EN.** The corpus assembled in this work brings together three types of cases. The first corresponds to theoretical reference cases, constructed to expose well-identifiable discrete geometric behaviors under controlled variations of connectivity, local density, and cycle structure [R1, R2]. This group includes elementary graphs such as the triangle, bridge-like graphs, dense clusters, and families of complete graphs with removed edges. The second type corresponds to identical reference cases, namely graphs that are widely used in the literature and available in a form directly reusable for comparison. In the current corpus, the most representative case in this group is `karate_club_graph` [R3, R4, R7]. The third type corresponds to domain-analog cases, where the main interest is not exact coincidence with a purely theoretical reference instance, but the possibility of contrasting geometric results on nontrivial power-system network models. In this category we place `powergraph_ieee118`, a benchmark topology derived from the public PowerGraph dataset; the comparison is domain-level and is not presented as a literal reproduction of an operating grid or its electrical state [R5, A4].
 
 ### 2.2 Finalidad del corpus / Purpose of the corpus
 
@@ -116,7 +124,7 @@ Within this framework, the contributions of the work can be summarized in four p
 | `asai_yamada_k5_minus_edge_extended` | positivo / positive | negativo / negative | transición ordenada dentro de la familia / ordered transition within the family |
 | `asai_yamada_k6_minus_perfect_matching_extended` | positivo / positive | negativo / negative | clique erosionada pero cohesionada / eroded clique but still cohesive |
 | `ni_ma_karate_club_extended` | positivo / positive | negativo / negative | estructura comunitaria no trivial / nontrivial community structure |
-| `sreejith_powergraph_ieee118_extended` | negativo / negative | negativo / negative | red operativa frágil y heterogénea / fragile and heterogeneous operational network |
+| `sreejith_powergraph_ieee118_extended` | negativo / negative | negativo / negative | topología de benchmark frágil y heterogénea / fragile and heterogeneous benchmark topology |
 
 ### 3.5 Casos destacados / Highlighted cases
 
@@ -192,9 +200,9 @@ Within this framework, the contributions of the work can be summarized in four p
 
 ### 4.5 Lectura conjunta / Joint reading
 
-**ES.** La principal ganancia interpretativa de la extensión aparece cuando las familias geométricas y estructurales se leen juntas y no por separado. En el grafo puente, por ejemplo, la linealidad de la estructura, el alto número de puentes y articulaciones, y la baja conectividad espectral componen una imagen coherente de fragilidad sostenida por escasa redundancia. En `karate_club_graph`, en cambio, la señal espectral de separación, la abundancia de triángulos y la profundidad de core sitúan la lectura en un entorno de comunidad densa pero no homogénea. En `powergraph_ieee118`, la negatividad media de ciertas magnitudes comparables se acompaña de una anatomía con puntos de corte, bloques estructurales y conectividad espectral baja, reforzando la lectura de una red operativa tensionada y heterogénea. La cifra aislada sugiere; la constelación de observables empieza a explicar.
+**ES.** La principal ganancia interpretativa de la extensión aparece cuando las familias geométricas y estructurales se leen juntas y no por separado. En el grafo puente, por ejemplo, la linealidad de la estructura, el alto número de puentes y articulaciones, y la baja conectividad espectral componen una imagen coherente de fragilidad sostenida por escasa redundancia. En `karate_club_graph`, en cambio, la señal espectral de separación, la abundancia de triángulos y la profundidad de core sitúan la lectura en un entorno de comunidad densa pero no homogénea. En `powergraph_ieee118`, la negatividad media de ciertas magnitudes comparables se acompaña de una anatomía con puntos de corte, bloques estructurales y conectividad espectral baja, reforzando la lectura de una topología de benchmark heterogénea y estructuralmente vulnerable. Esta lectura es topológica y no constituye por sí sola una evaluación de estabilidad eléctrica. La cifra aislada sugiere; la constelación de observables empieza a explicar.
 
-**EN.** The main interpretive gain of the extension appears when geometric and structural families are read together rather than in isolation. In the bridge-like graph, for instance, the linearity of the structure, the high number of bridges and articulation points, and the low spectral connectivity compose a coherent picture of fragility sustained by low redundancy. In `karate_club_graph`, by contrast, the spectral split signal, the abundance of triangles, and the depth of the core place geometric reading in an environment of dense but nonhomogeneous community structure. In `powergraph_ieee118`, the negative mean of certain comparable quantities is accompanied by an anatomy with cut points, structural blocks, and low spectral connectivity, reinforcing the reading of a tense and heterogeneous operational network. The isolated figure suggests; the observable constellation begins to explain.
+**EN.** The main interpretive gain of the extension appears when geometric and structural families are read together rather than in isolation. In the bridge-like graph, for instance, the linearity of the structure, the high number of bridges and articulation points, and the low spectral connectivity compose a coherent picture of fragility sustained by low redundancy. In `karate_club_graph`, by contrast, the spectral split signal, the abundance of triangles, and the depth of the core place geometric reading in an environment of dense but nonhomogeneous community structure. In `powergraph_ieee118`, the negative mean of certain comparable quantities is accompanied by an anatomy with cut points, structural blocks, and low spectral connectivity, supporting a reading of a heterogeneous and structurally vulnerable benchmark topology. This is a topological reading and does not by itself constitute an electrical-stability assessment. The isolated figure suggests; the observable constellation begins to explain.
 
 ## 5. Semántica de evidencia y alcance interpretativo / Evidence semantics and interpretive scope
 
@@ -286,7 +294,7 @@ Within this framework, the contributions of the work can be summarized in four p
 
 ## Artifact citations / Citas de artefactos
 
-- `[A1]` Frozen extended baseline: [paper_extended_battery.json](../baselines/paper_extended_battery.json)
-- `[A2]` Summary table artifact: [paper_extended_battery_summary.csv](paper_extended_battery_summary.csv)
-- `[A3]` Reference alignment artifact: [paper_extended_battery_reference.csv](paper_extended_battery_reference.csv)
-- `[A4]` PowerGraph IEEE118 local dataset manifest: [manifest.json](../../../examples/datasets/external/powergraph_ieee118/manifest.json)
+- `[A1]` Frozen extended baseline: [paper_extended_battery.json](paper_extended_battery.json)
+- `[A2]` Summary table artifact: [decliv_atlas_paper_extended_battery_summary.csv](decliv_atlas_paper_extended_battery_summary.csv)
+- `[A3]` Reference alignment artifact: [decliv_atlas_paper_extended_battery_reference.csv](decliv_atlas_paper_extended_battery_reference.csv)
+- `[A4]` PowerGraph IEEE118 dataset manifest: [manifest.json](../datasets/paper_dataset_export/external/powergraph_ieee118/manifest.json)

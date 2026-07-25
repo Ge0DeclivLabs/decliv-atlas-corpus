@@ -1,9 +1,12 @@
-# Paper Identical Reproduction: PowerGraph IEEE118 / Reproducción análoga: PowerGraph IEEE118
+# Domain-Analog Reproduction: PowerGraph IEEE118 / Reproducción análoga: PowerGraph IEEE118
 
 ## EN
 
 This note records the domain-analog case `powergraph_ieee118` using the frozen paper corpus.
-The goal is to preserve the same operational network front while documenting its geometric and structural profile under Decliv Atlas.
+The goal is to preserve the same public benchmark topology while documenting
+its geometric and structural profile under Decliv Atlas. The source is the
+PowerGraph IEEE118 PF/OPF dataset; the frozen graph is an undirected topology
+projection, not a live operational state.
 
 ### Frozen figures
 
@@ -22,12 +25,15 @@ The case is a strong domain analog because the comparable front and the structur
 - low spectral cohesion;
 - multiple bridges and articulation points;
 - negative mean curvature in the comparable families;
-- motif-rich but fragile operational topology.
+- motif-rich but structurally vulnerable benchmark topology.
 
 ## ES
 
 Esta nota registra el caso análogo de dominio `powergraph_ieee118` usando el corpus congelado del paper.
-El objetivo es preservar el mismo frente operativo de red mientras se documenta su perfil geométrico y estructural bajo Decliv Atlas.
+El objetivo es preservar la misma topología pública de benchmark mientras se
+documenta su perfil geométrico y estructural bajo Decliv Atlas. La fuente es el
+dataset PF/OPF IEEE118 de PowerGraph; el grafo congelado es una proyección
+topológica no dirigida, no un estado operacional vivo.
 
 ### Figuras congeladas
 
@@ -46,4 +52,4 @@ El caso es un análogo de dominio sólido porque el frente comparable y la exten
 - cohesión espectral baja;
 - múltiples puentes y puntos de articulación;
 - curvatura media negativa en las familias comparables;
-- topología operativa rica en motivos pero frágil.
+- topología de benchmark rica en motivos pero estructuralmente vulnerable.

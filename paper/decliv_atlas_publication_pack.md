@@ -9,18 +9,18 @@ entrega de demo.
 
 ## Reading order / Orden de lectura
 
-1. [decliv-atlas_paper_draft.md](decliv-atlas_paper_draft.md)
-2. [paper_extended_battery_tables.md](paper_extended_battery_tables.md)
+1. [decliv_atlas_paper_draft.md](decliv_atlas_paper_draft.md)
+2. [decliv_atlas_paper_extended_battery_tables.md](decliv_atlas_paper_extended_battery_tables.md)
 3. [figures/README.md](figures/README.md)
 4. [decliv_atlas_related_work.md](decliv_atlas_related_work.md)
 5. [decliv_atlas_paper_identical_karate_club.md](decliv_atlas_paper_identical_karate_club.md)
 6. [decliv_atlas_paper_domain_analog_powergraph_ieee118.md](decliv_atlas_paper_domain_analog_powergraph_ieee118.md)
-7. [decliv-atlas_paper_working_bibliography.md](decliv-atlas_paper_working_bibliography.md)
-8. [decliv-atlas_paper_references.bib](decliv-atlas_paper_references.bib)
-9. [decliv-atlas_paper_manuscript.tex](decliv-atlas_paper_manuscript.tex)
-10. [paper_extended_battery_report.md](paper_extended_battery_report.md)
-11. [decliv-atlas_whitepaper.md](decliv-atlas_whitepaper.md)
-12. [decliv-atlas_demo_brief.md](decliv-atlas_demo_brief.md)
+7. [decliv_atlas_paper_working_bibliography.md](decliv_atlas_paper_working_bibliography.md)
+8. [decliv_atlas_paper_references.bib](decliv_atlas_paper_references.bib)
+9. [decliv_atlas_paper_manuscript.tex](decliv_atlas_paper_manuscript.tex)
+10. [decliv_atlas_paper_extended_battery_report.md](decliv_atlas_paper_extended_battery_report.md)
+11. [decliv_atlas_whitepaper.md](decliv_atlas_whitepaper.md)
+12. [decliv_atlas_demo_brief.md](decliv_atlas_demo_brief.md)
 
 ## Core claims / Claims centrales
 
@@ -54,14 +54,14 @@ acercamiento temprano a investigación.
 
 ## Publication status / Estado de publicación
 
-- **EN.** Figures rendered from the same frozen artifacts are now available in `docs/paper/figures/`.
-- **ES.** Las figuras renderizadas desde los mismos artefactos congelados ya están disponibles en `docs/paper/figures/`.
+- **EN.** Figures rendered from the same frozen artifacts are available in `figures/`.
+- **ES.** Las figuras renderizadas desde los mismos artefactos congelados están disponibles en `figures/`.
 
 - **EN.** The corpus already includes the main comparison fronts and the extended structural battery.
 - **ES.** El corpus ya incluye los frentes principales de comparación y la batería estructural extendida.
 
-- **EN.** A stable related-work note is now available in `docs/paper/decliv_atlas_related_work.md`.
-- **ES.** Ya hay una nota estable de trabajo relacionado en `docs/paper/decliv_atlas_related_work.md`.
+- **EN.** A stable related-work note is available in `decliv_atlas_related_work.md`.
+- **ES.** Hay una nota estable de trabajo relacionado en `decliv_atlas_related_work.md`.
 
 - **EN.** Identical and domain-analog reproductions are now documented in dedicated notes, so the public package is ready for technical review.
 - **ES.** Las reproducciones idénticas y análogas de dominio ya quedaron documentadas en notas dedicadas, así que el paquete público ya está listo para revisión técnica.

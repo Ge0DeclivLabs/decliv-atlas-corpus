@@ -1,7 +1,8 @@
 # Decliv Atlas Paper Bundle
 
-This directory contains the public paper package, frozen tables, reproducible
-reports, exported datasets, related-work notes, and figure assets used to validate Decliv Atlas.
+This directory contains the canonical paper source, generated reading formats,
+frozen tables, reproducible reports, related-work notes, and figure assets used
+to evaluate Decliv Atlas.
 
 The canonical source for the public paper now lives here, not in the engine
 repository.
@@ -28,3 +29,8 @@ repository.
 ## Build manifest
 
 - `paper_build_manifest.json` records the frozen author, project, machine, and artifact hashes once the release is locked.
+
+## Rebuild
+
+From the repository root, run `./scripts/build_paper.sh`. The Markdown source is
+canonical; TeX, PDF, DOCX, and plain-text reading formats are generated from it.

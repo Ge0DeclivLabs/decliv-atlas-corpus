@@ -24,13 +24,13 @@ Sobre los casos de paper ya versionados se ejecutó una batería extendida con:
 
 La baseline congelada es:
 
-- `docs/validation/baselines/paper_extended_battery.json`
+- `paper/paper_extended_battery.json`
 
 Y las tablas derivadas listas para borrador están en:
 
-- `docs/validation/reproductions/paper_extended_battery_summary.csv`
-- `docs/validation/reproductions/paper_extended_battery_reference.csv`
-- `docs/validation/reproductions/paper_extended_battery_tables.md`
+- `paper/decliv_atlas_paper_extended_battery_summary.csv`
+- `paper/decliv_atlas_paper_extended_battery_reference.csv`
+- `paper/decliv_atlas_paper_extended_battery_tables.md`
 
 ## Resumen por caso
 

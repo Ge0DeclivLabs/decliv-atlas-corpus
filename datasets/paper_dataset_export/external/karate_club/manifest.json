@@ -1,0 +1,18 @@
+{
+  "schema_version": "decliv.dataset-provenance.v1",
+  "dataset_id": "karate_club_graph",
+  "title": "Zachary karate club graph",
+  "source": {
+    "citation": "Zachary, W. W. (1977). An information flow model for conflict and fission in small groups. Journal of Anthropological Research 33(4), 452-473.",
+    "doi": "10.1086/jar.33.4.3629752"
+  },
+  "representation": {
+    "path": "graph.json",
+    "node_count": 34,
+    "edge_count": 77,
+    "directed": false,
+    "transformation": "Canonical undirected benchmark representation serialized as GeometryGraph."
+  },
+  "attribution_requirement": "Cite the original Zachary study and this corpus release.",
+  "sha256": "763e606bdd3f7e88f0ee7bd54aa7f45fe496f701673ffb5646183debb9a8e6e1"
+}

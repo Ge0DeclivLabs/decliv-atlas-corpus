@@ -70,23 +70,23 @@ El claim del paper es intencionalmente acotado:
 
 The paper formalization should be anchored in the following frozen artifacts:
 
-- `docs/validation/baselines/paper_extended_battery.json`
-- `docs/validation/reproductions/paper_extended_battery_summary.csv`
-- `docs/validation/reproductions/paper_extended_battery_reference.csv`
-- `docs/validation/reproductions/paper_extended_battery_tables.md`
-- `docs/validation/reproductions/paper_extended_battery_report.md`
-- `docs/validation/paper_cases.md`
-- `docs/validation/comparisons.md`
+- `paper/paper_extended_battery.json`
+- `paper/decliv_atlas_paper_extended_battery_summary.csv`
+- `paper/decliv_atlas_paper_extended_battery_reference.csv`
+- `paper/decliv_atlas_paper_extended_battery_tables.md`
+- `paper/decliv_atlas_paper_extended_battery_report.md`
+- `paper/paper_cases.json`
+- `paper/graphricci_reference.md`
 
 La formalización debe anclarse en estos artefactos congelados:
 
-- `docs/validation/baselines/paper_extended_battery.json`
-- `docs/validation/reproductions/paper_extended_battery_summary.csv`
-- `docs/validation/reproductions/paper_extended_battery_reference.csv`
-- `docs/validation/reproductions/paper_extended_battery_tables.md`
-- `docs/validation/reproductions/paper_extended_battery_report.md`
-- `docs/validation/paper_cases.md`
-- `docs/validation/comparisons.md`
+- `paper/paper_extended_battery.json`
+- `paper/decliv_atlas_paper_extended_battery_summary.csv`
+- `paper/decliv_atlas_paper_extended_battery_reference.csv`
+- `paper/decliv_atlas_paper_extended_battery_tables.md`
+- `paper/decliv_atlas_paper_extended_battery_report.md`
+- `paper/paper_cases.json`
+- `paper/graphricci_reference.md`
 
 ## 5. Claim taxonomy / Taxonomía de claims
 

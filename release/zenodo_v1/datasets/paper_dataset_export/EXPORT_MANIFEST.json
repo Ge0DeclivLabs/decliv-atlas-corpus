@@ -1,5 +1,6 @@
 {
-  "paper_cases_source": "docs/validation/paper_cases.json",
+  "schema_version": "decliv.paper-dataset-export.v2",
+  "paper_cases_source": "paper/paper_cases.json",
   "exported": [
     {
       "dataset_id": "triangle_summary_exact",
@@ -39,12 +40,14 @@
     {
       "dataset_id": "karate_club_graph",
       "source": "examples/datasets/external/karate_club/graph.json",
-      "exported_as": "external/karate_club/graph.json"
+      "exported_as": "external/karate_club/graph.json",
+      "provenance_manifest": "external/karate_club/manifest.json"
     },
     {
       "dataset_id": "powergraph_ieee118",
       "source": "examples/datasets/external/powergraph_ieee118/operational_topology_graph.json",
-      "exported_as": "external/powergraph_ieee118/operational_topology_graph.json"
+      "exported_as": "external/powergraph_ieee118/operational_topology_graph.json",
+      "provenance_manifest": "external/powergraph_ieee118/manifest.json"
     }
   ]
 }

@@ -7,8 +7,8 @@ Decliv Atlas public research outputs are now documented with concrete summaries,
 - comparison tables derived from the frozen paper corpus;
 - extended battery summaries over the same benchmark cases;
 - structural anatomy over nontrivial graphs;
-- figure assets in `docs/paper/figures/`;
-- a stable related-work note in `docs/paper/decliv_atlas_related_work.md`.
+- figure assets in `paper/figures/`;
+- a stable related-work note in `paper/decliv_atlas_related_work.md`.
 
 ## What the corpus shows
 

@@ -1,0 +1,23 @@
+{
+  "schema_version": "decliv.dataset-provenance.v1",
+  "dataset_id": "powergraph_ieee118",
+  "title": "PowerGraph IEEE118 topology projection",
+  "source": {
+    "authors": ["Anna Varbella", "Kenza Amara"],
+    "title": "PowerGraph",
+    "version": 5,
+    "figshare_article_id": 22820534,
+    "doi": "10.6084/m9.figshare.22820534.v5",
+    "url": "https://figshare.com/articles/dataset/PowerGraph/22820534",
+    "license": "CC BY 4.0"
+  },
+  "representation": {
+    "path": "operational_topology_graph.json",
+    "node_count": 118,
+    "edge_count": 214,
+    "directed": false,
+    "transformation": "Unique undirected topology projection from the published IEEE118 PF/OPF graph; self-loops and duplicate arcs removed. Electrical state is not claimed."
+  },
+  "attribution_requirement": "Cite PowerGraph DOI 10.6084/m9.figshare.22820534.v5 and this corpus release.",
+  "sha256": "6cf5ffe535fce6ac2f04058780efb541082c99c7564f35fd01ba807c0b62ee6d"
+}

@@ -103,26 +103,26 @@ Use in future:
 
 ### [A1] Frozen extended baseline
 
-[paper_extended_battery.json](../baselines/paper_extended_battery.json)
+[paper_extended_battery.json](paper_extended_battery.json)
 
 ### [A2] Summary artifact
 
-[paper_extended_battery_summary.csv](paper_extended_battery_summary.csv)
+[decliv_atlas_paper_extended_battery_summary.csv](decliv_atlas_paper_extended_battery_summary.csv)
 
 ### [A3] Reference-alignment artifact
 
-[paper_extended_battery_reference.csv](paper_extended_battery_reference.csv)
+[decliv_atlas_paper_extended_battery_reference.csv](decliv_atlas_paper_extended_battery_reference.csv)
 
 ### [A4] PowerGraph IEEE118 manifest
 
-[manifest.json](../../../examples/datasets/external/powergraph_ieee118/manifest.json)
+[manifest.json](../datasets/paper_dataset_export/external/powergraph_ieee118/manifest.json)
 
 ### [A5] Case taxonomy note
 
-[paper_cases.md](../paper_cases.md)
+[paper_cases.json](paper_cases.json)
 
 ## Notes / Notas
 
-**ES.** La bibliografia final del paper deberia migrar estas entradas a BibTeX y completar related work para familias extendidas como Lin-Lu-Yau, Bakry-Emery, Knill, Menger y señales espectrales, pero esas citas no son necesarias todavia para sostener el nucleo argumental ya escrito.
+**ES.** Las referencias bibliográficas formales están disponibles en `decliv_atlas_paper_references.bib`; esta nota conserva la correspondencia de uso entre cada referencia, caso y artefacto.
 
-**EN.** The final paper bibliography should migrate these entries to BibTeX and complete related work for extended families such as Lin-Lu-Yau, Bakry-Emery, Knill, Menger, and spectral signals, but those citations are not yet necessary to support the core argument already written.
+**EN.** Formal bibliography records are available in `decliv_atlas_paper_references.bib`; this note preserves the usage mapping among each reference, case, and artifact.

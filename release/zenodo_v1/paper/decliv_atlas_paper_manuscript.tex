@@ -2,8 +2,11 @@
 \PassOptionsToPackage{unicode}{hyperref}
 \PassOptionsToPackage{hyphens}{url}
 \documentclass[
+  english,
+  10pt,
 ]{article}
 \usepackage{xcolor}
+\usepackage[margin=20mm]{geometry}
 \usepackage{amsmath,amssymb}
 \setcounter{secnumdepth}{-\maxdimen} % remove section numbering
 \usepackage{iftex}
@@ -47,9 +50,18 @@
 % Allow footnotes in longtable head/foot
 \IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
 \makesavenoteenv{longtable}
+\ifLuaTeX
+\usepackage[bidi=basic,shorthands=off]{babel}
+\else
+\usepackage[bidi=default,shorthands=off]{babel}
+\fi
+\ifLuaTeX
+  \usepackage{selnolig} % disable illegal ligatures
+\fi
 \setlength{\emergencystretch}{3em} % prevent overfull lines
 \providecommand{\tightlist}{%
   \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+\usepackage{pdflscape}
 \usepackage{bookmark}
 \IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
 \urlstyle{same}
@@ -58,31 +70,43 @@
 \@ifundefined{xmpquote}{\newcommand{\xmpquote}[1]{#1}}{}
 \makeatother
 \hypersetup{
+  pdftitle={Decliv Atlas: Curvature Benchmark Reproduction and Extended Structural Geometry on Graphs},
+  pdfauthor={Diego Armando Alfaro Reséndiz},
+  pdflang={en},
   hidelinks,
   pdfcreator={LaTeX via pandoc}}
 
-\author{}
-\date{}
+\ifXeTeX
+\special{pdf:trailerid [ <18a6fb24ab59c33ba156002f6efe8fb9> <18a6fb24ab59c33ba156002f6efe8fb9> ]}
+\fi
+\ifPDFTeX
+\pdftrailerid{}
+\pdftrailer{/ID [ <18a6fb24ab59c33ba156002f6efe8fb9> <18a6fb24ab59c33ba156002f6efe8fb9> ]}
+\fi
+\ifLuaTeX
+\pdfvariable trailerid {[ <18a6fb24ab59c33ba156002f6efe8fb9> <18a6fb24ab59c33ba156002f6efe8fb9> ]}
+\fi
+
+\title{Decliv Atlas: Curvature Benchmark Reproduction and Extended
+Structural Geometry on Graphs}
+\usepackage{etoolbox}
+\makeatletter
+\providecommand{\subtitle}[1]{% add subtitle to \maketitle
+  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
+}
+\makeatother
+\subtitle{A reproducible corpus for reference-case comparison and
+documented geometric extension}
+\author{Diego Armando Alfaro Reséndiz}
+\date{2026-07-25}
 
 \begin{document}
+\maketitle
 
-\section{Decliv Atlas Paper Draft / Borrador de Paper Decliv
-Atlas}\label{decliv-atlas-paper-draft-borrador-de-paper-decliv-atlas}
-
-\textbf{Autor / Author.} Diego Armando Alfaro Reséndiz
-
-\subsection{Title / Título}\label{title-tuxedtulo}
-
-\textbf{ES.} Decliv Atlas: reproducción de benchmarks de curvatura y
-geometría estructural extendida sobre grafos\\
-\textbf{ES. Subtítulo.} Un corpus reproducible para contraste con casos
-de referencia y una extensión geométrica documentada sobre los mismos
-grafos
-
-\textbf{EN.} Decliv Atlas: Curvature Benchmark Reproduction and Extended
-Structural Geometry on Graphs\\
-\textbf{EN. Subtitle.} A reproducible corpus for reference-case
-comparison and a documented geometric extension over the same graphs
+\textbf{Título en español.} Decliv Atlas: reproducción de benchmarks de
+curvatura y geometría estructural extendida sobre grafos
+\textbf{Subtítulo.} Un corpus reproducible para contraste con casos de
+referencia y una extensión geométrica documentada
 
 \subsection{Resumen / Abstract}\label{resumen-abstract}
 
@@ -273,14 +297,15 @@ completos con aristas removidas. El segundo tipo corresponde a casos
 idénticos de referencia, es decir, grafos ampliamente usados en la
 literatura y disponibles en forma directamente reutilizable para
 contraste. En el corpus actual, el caso más representativo de este grupo
-es \texttt{karate\_club\_graph} {[}R3, R4, R7{]}. El tercer tipo
+es \nolinkurl{karate_club_graph} {[}R3, R4, R7{]}. El tercer tipo
 corresponde a casos análogos de dominio, donde el interés principal no
 es la coincidencia exacta con una instancia de referencia puramente
 teórica, sino la posibilidad de contrastar resultados geométricos sobre
-redes reales o cuasi-reales con estructura no trivial. En esta categoría
-situamos \texttt{powergraph\_ieee118}, que ofrece un caso operativo con
-heterogeneidad local y jerarquía estructural; aquí el contraste es de
-dominio, no de reproducción literal {[}R5, A4{]}.
+modelos de redes eléctricas con estructura no trivial. En esta categoría
+situamos \nolinkurl{powergraph_ieee118}, una topología de benchmark
+derivada del dataset público PowerGraph; aquí el contraste es de
+dominio, no una reproducción literal de una red operativa ni de su
+estado eléctrico {[}R5, A4{]}.
 
 \textbf{EN.} The corpus assembled in this work brings together three
 types of cases. The first corresponds to theoretical reference cases,
@@ -292,14 +317,15 @@ complete graphs with removed edges. The second type corresponds to
 identical reference cases, namely graphs that are widely used in the
 literature and available in a form directly reusable for comparison. In
 the current corpus, the most representative case in this group is
-\texttt{karate\_club\_graph} {[}R3, R4, R7{]}. The third type
+\nolinkurl{karate_club_graph} {[}R3, R4, R7{]}. The third type
 corresponds to domain-analog cases, where the main interest is not exact
 coincidence with a purely theoretical reference instance, but the
-possibility of contrasting geometric results on real or quasi-real
-networks with nontrivial structure. In this category we place
-\texttt{powergraph\_ieee118}, which provides an operational case with
-local heterogeneity and structural hierarchy; here the contrast is
-domain-level, not literal reproduction {[}R5, A4{]}.
+possibility of contrasting geometric results on nontrivial power-system
+network models. In this category we place
+\nolinkurl{powergraph_ieee118}, a benchmark topology derived from the
+public PowerGraph dataset; the comparison is domain-level and is not
+presented as a literal reproduction of an operating grid or its
+electrical state {[}R5, A4{]}.
 
 \subsubsection{2.2 Finalidad del corpus / Purpose of the
 corpus}\label{finalidad-del-corpus-purpose-of-the-corpus}
@@ -395,6 +421,8 @@ table}\label{tabla-de-casos-y-referencias-case-and-reference-table}
 \textbf{Tabla 1 / Table 1. Casos, referencias y magnitudes comparables /
 Cases, references, and comparable quantities}
 
+\begin{landscape}\footnotesize
+
 {\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
   >{\raggedright\arraybackslash}p{(\linewidth - 8\tabcolsep) * \real{0.2000}}
@@ -418,38 +446,40 @@ Magnitudes comparables / Comparable quantities
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-\texttt{jost\_liu\_triangle\_extended} & teórico / theoretical &
-\texttt{triangle\_summary\_exact} & \texttt{triangle\_summary\_exact} &
+\nolinkurl{jost_liu_triangle_extended} & teórico / theoretical &
+\nolinkurl{triangle_summary_exact} & \nolinkurl{triangle_summary_exact}
+& Ollivier-Ricci, Forman 1D \\
+\nolinkurl{jost_liu_bridge_extended} & teórico / theoretical &
+\nolinkurl{bridge_graph_medium} & \nolinkurl{bridge_graph_medium} &
 Ollivier-Ricci, Forman 1D \\
-\texttt{jost\_liu\_bridge\_extended} & teórico / theoretical &
-\texttt{bridge\_graph\_medium} & \texttt{bridge\_graph\_medium} &
+\nolinkurl{asai_yamada_dense_extended} & teórico / theoretical &
+\nolinkurl{dense_cluster_summary} & \nolinkurl{dense_cluster_summary} &
 Ollivier-Ricci, Forman 1D \\
-\texttt{asai\_yamada\_dense\_extended} & teórico / theoretical &
-\texttt{dense\_cluster\_summary} & \texttt{dense\_cluster\_summary} &
-Ollivier-Ricci, Forman 1D \\
-\texttt{asai\_yamada\_k4\_minus\_edge\_extended} & teórico / theoretical
-& \texttt{complete\_k4\_minus\_edge} &
-\texttt{complete\_k4\_minus\_edge} & Ollivier-Ricci, Forman 1D \\
-\texttt{asai\_yamada\_k5\_minus\_two\_adjacent\_edges\_extended} &
-teórico / theoretical &
-\texttt{complete\_k5\_minus\_two\_adjacent\_edges} &
-\texttt{complete\_k5\_minus\_two\_adjacent\_edges} & Ollivier-Ricci,
+\nolinkurl{asai_yamada_k4_minus_edge_extended} & teórico / theoretical &
+\nolinkurl{complete_k4_minus_edge} & \nolinkurl{complete_k4_minus_edge}
+& Ollivier-Ricci, Forman 1D \\
+\nolinkurl{asai_yamada_k5_minus_two_adjacent_edges_extended} & teórico /
+theoretical & \nolinkurl{complete_k5_minus_two_adjacent_edges} &
+\nolinkurl{complete_k5_minus_two_adjacent_edges} & Ollivier-Ricci,
 Forman 1D \\
-\texttt{asai\_yamada\_k5\_minus\_edge\_extended} & teórico / theoretical
-& \texttt{complete\_k5\_minus\_edge} &
-\texttt{complete\_k5\_minus\_edge} & Ollivier-Ricci, Forman 1D \\
-\texttt{asai\_yamada\_k6\_minus\_perfect\_matching\_extended} & teórico
-/ theoretical & \texttt{complete\_k6\_minus\_perfect\_matching} &
-\texttt{complete\_k6\_minus\_perfect\_matching} & Ollivier-Ricci, Forman
+\nolinkurl{asai_yamada_k5_minus_edge_extended} & teórico / theoretical &
+\nolinkurl{complete_k5_minus_edge} & \nolinkurl{complete_k5_minus_edge}
+& Ollivier-Ricci, Forman 1D \\
+\nolinkurl{asai_yamada_k6_minus_perfect_matching_extended} & teórico /
+theoretical & \nolinkurl{complete_k6_minus_perfect_matching} &
+\nolinkurl{complete_k6_minus_perfect_matching} & Ollivier-Ricci, Forman
 1D \\
-\texttt{ni\_ma\_karate\_club\_extended} & idéntico / identical &
-\texttt{karate\_club\_graph} & \texttt{karate\_club\_graph} &
+\nolinkurl{ni_ma_karate_club_extended} & idéntico / identical &
+\nolinkurl{karate_club_graph} & \nolinkurl{karate_club_graph} &
 Ollivier-Ricci, Forman 1D \\
-\texttt{sreejith\_powergraph\_ieee118\_extended} & análogo de dominio /
-domain-analog & \texttt{powergraph\_ieee118} &
-\texttt{powergraph\_ieee118\_operational} & Ollivier-Ricci, Forman 1D \\
+\nolinkurl{sreejith_powergraph_ieee118_extended} & análogo de dominio /
+domain-analog & \nolinkurl{powergraph_ieee118} &
+\nolinkurl{powergraph_ieee118_operational} & Ollivier-Ricci, Forman
+1D \\
 \end{longtable}
 }
+
+\end{landscape}
 
 \subsubsection{3.3 Tabla principal de contraste numérico / Main
 numerical comparison
@@ -473,6 +503,8 @@ legibility.
 
 \textbf{Tabla 2 / Table 2. Contraste numérico principal / Main numerical
 comparison}
+
+\begin{landscape}\footnotesize
 
 {\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
@@ -503,28 +535,30 @@ Delta Forman
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-\texttt{jost\_liu\_triangle\_extended} & 0.750000000000 & 0.750000000000
+\nolinkurl{jost_liu_triangle_extended} & 0.750000000000 & 0.750000000000
 & 0.0 & 0.000000000000 & 0.000000000000 & 0.0 \\
-\texttt{jost\_liu\_bridge\_extended} & 0.142857142857 & 0.142857142857 &
+\nolinkurl{jost_liu_bridge_extended} & 0.142857142857 & 0.142857142857 &
 0.0 & 0.285714285714 & 0.285714285714 & 0.0 \\
-\texttt{asai\_yamada\_dense\_extended} & 0.477083333333 & 0.477083333333
+\nolinkurl{asai_yamada_dense_extended} & 0.477083333333 & 0.477083333333
 & 0.0 & -4.166666666667 & -4.166666666667 & 0.0 \\
-\texttt{asai\_yamada\_k4\_minus\_edge\_extended} & 0.533333333333 &
+\nolinkurl{asai_yamada_k4_minus_edge_extended} & 0.533333333333 &
 0.533333333333 & 0.0 & -1.200000000000 & -1.200000000000 & 0.0 \\
-\texttt{asai\_yamada\_k5\_minus\_two\_adjacent\_edges\_extended} &
+\nolinkurl{asai_yamada_k5_minus_two_adjacent_edges_extended} &
 0.500000000000 & 0.500000000000 & 0.0 & -2.500000000000 &
 -2.500000000000 & 0.0 \\
-\texttt{asai\_yamada\_k5\_minus\_edge\_extended} & 0.541666666667 &
+\nolinkurl{asai_yamada_k5_minus_edge_extended} & 0.541666666667 &
 0.541666666667 & 0.0 & -3.333333333333 & -3.333333333333 & 0.0 \\
-\texttt{asai\_yamada\_k6\_minus\_perfect\_matching\_extended} &
+\nolinkurl{asai_yamada_k6_minus_perfect_matching_extended} &
 0.500000000000 & 0.500000000000 & 0.0 & -4.000000000000 &
 -4.000000000000 & 0.0 \\
-\texttt{ni\_ma\_karate\_club\_extended} & 0.072150072150 &
-0.072150072150 & 0.0 & -11.272727272727 & -11.272727272727 & 0.0 \\
-\texttt{sreejith\_powergraph\_ieee118\_extended} & -0.064237501854 &
+\nolinkurl{ni_ma_karate_club_extended} & 0.072150072150 & 0.072150072150
+& 0.0 & -11.272727272727 & -11.272727272727 & 0.0 \\
+\nolinkurl{sreejith_powergraph_ieee118_extended} & -0.064237501854 &
 -0.064237501854 & 0.0 & -4.588785046729 & -4.588785046729 & 0.0 \\
 \end{longtable}
 }
+
+\end{landscape}
 
 \subsubsection{3.4 Tabla de lectura geométrica resumida / Compact
 geometric reading
@@ -532,6 +566,8 @@ table}\label{tabla-de-lectura-geomuxe9trica-resumida-compact-geometric-reading-t
 
 \textbf{Tabla 3 / Table 3. Lectura geométrica resumida / Compact
 geometric reading}
+
+\begin{landscape}\footnotesize
 
 {\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
@@ -553,40 +589,44 @@ Lectura breve / Short reading
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-\texttt{jost\_liu\_triangle\_extended} & positivo / positive & nulo /
+\nolinkurl{jost_liu_triangle_extended} & positivo / positive & nulo /
 zero & cohesión local máxima en caso mínimo / maximal local cohesion in
 a minimal case \\
-\texttt{jost\_liu\_bridge\_extended} & positivo débil / weakly positive
+\nolinkurl{jost_liu_bridge_extended} & positivo débil / weakly positive
 & positivo débil / weakly positive & fragilidad estructural explícita /
 explicit structural fragility \\
-\texttt{asai\_yamada\_dense\_extended} & positivo / positive & negativo
+\nolinkurl{asai_yamada_dense_extended} & positivo / positive & negativo
 / negative & densidad alta con cierre local fuerte / high density with
 strong local closure \\
-\texttt{asai\_yamada\_k4\_minus\_edge\_extended} & positivo / positive &
+\nolinkurl{asai_yamada_k4_minus_edge_extended} & positivo / positive &
 negativo / negative & erosión leve de completitud / mild erosion of
 completeness \\
-\texttt{asai\_yamada\_k5\_minus\_two\_adjacent\_edges\_extended} &
-positivo / positive & negativo / negative & pérdida adicional de
-redundancia / additional loss of redundancy \\
-\texttt{asai\_yamada\_k5\_minus\_edge\_extended} & positivo / positive &
+\nolinkurl{asai_yamada_k5_minus_two_adjacent_edges_extended} & positivo
+/ positive & negativo / negative & pérdida adicional de redundancia /
+additional loss of redundancy \\
+\nolinkurl{asai_yamada_k5_minus_edge_extended} & positivo / positive &
 negativo / negative & transición ordenada dentro de la familia / ordered
 transition within the family \\
-\texttt{asai\_yamada\_k6\_minus\_perfect\_matching\_extended} & positivo
-/ positive & negativo / negative & clique erosionada pero cohesionada /
+\nolinkurl{asai_yamada_k6_minus_perfect_matching_extended} & positivo /
+positive & negativo / negative & clique erosionada pero cohesionada /
 eroded clique but still cohesive \\
-\texttt{ni\_ma\_karate\_club\_extended} & positivo / positive & negativo
+\nolinkurl{ni_ma_karate_club_extended} & positivo / positive & negativo
 / negative & estructura comunitaria no trivial / nontrivial community
 structure \\
-\texttt{sreejith\_powergraph\_ieee118\_extended} & negativo / negative &
-negativo / negative & red operativa frágil y heterogénea / fragile and
-heterogeneous operational network \\
+\nolinkurl{sreejith_powergraph_ieee118_extended} & negativo / negative &
+negativo / negative & topología de benchmark frágil y heterogénea /
+fragile and heterogeneous benchmark topology \\
 \end{longtable}
 }
+
+\end{landscape}
 
 \subsubsection{3.5 Casos destacados / Highlighted
 cases}\label{casos-destacados-highlighted-cases}
 
 \textbf{Tabla 4 / Table 4. Casos destacados / Highlighted cases}
+
+\begin{landscape}\footnotesize
 
 {\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
@@ -605,16 +645,18 @@ Señal adicional relevante / Relevant additional signal
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-\texttt{ni\_ma\_karate\_club\_extended} & Ricci medio
-\texttt{0.072150072150}, Forman medio \texttt{-11.272727272727} &
-\texttt{split\_accuracy\ =\ 0.941176470588}, \texttt{44} triángulos,
-\texttt{2} bridges \\
-\texttt{sreejith\_powergraph\_ieee118\_extended} & Ricci medio
-\texttt{-0.064237501854}, Forman medio \texttt{-4.588785046729} &
-\texttt{51} triángulos, \texttt{5} bridges, \texttt{6} articulation
-points \\
+\nolinkurl{ni_ma_karate_club_extended} & Ricci medio
+\nolinkurl{0.072150072150}, Forman medio \nolinkurl{-11.272727272727} &
+\nolinkurl{split_accuracy = 0.941176470588}, \nolinkurl{44} triángulos,
+\nolinkurl{2} bridges \\
+\nolinkurl{sreejith_powergraph_ieee118_extended} & Ricci medio
+\nolinkurl{-0.064237501854}, Forman medio \nolinkurl{-4.588785046729} &
+\nolinkurl{51} triángulos, \nolinkurl{5} bridges, \nolinkurl{6}
+articulation points \\
 \end{longtable}
 }
+
+\end{landscape}
 
 \textbf{ES.} En conjunto, estas tablas muestran que el frente
 reproducible de contraste no se reduce a una colección de coincidencias
@@ -664,6 +706,8 @@ coverage}\label{cobertura-de-la-extensiuxf3n-extension-coverage}
 \textbf{Tabla 5 / Table 5. Cobertura de la extensión / Extension
 coverage}
 
+\begin{landscape}\footnotesize
+
 {\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
   >{\raggedright\arraybackslash}p{(\linewidth - 4\tabcolsep) * \real{0.3333}}
@@ -687,9 +731,9 @@ Balanced Forman & sí / yes & presente en todos los casos \\
 Lin-Lu-Yau & sí / yes & presente en todos los casos \\
 Multiscale Ricci & sí / yes & presente en todos los casos \\
 Coarse Ricci & sí / yes & presente en todos los casos \\
-\texttt{lambda2} global & sí / yes & presente en todos los grafos no
+\nolinkurl{lambda2} global & sí / yes & presente en todos los grafos no
 triviales \\
-\texttt{lambda2} local & sí / yes & presente en todos los casos \\
+\nolinkurl{lambda2} local & sí / yes & presente en todos los casos \\
 Heat & sí / yes & presente en todos los grafos no triviales \\
 Effective resistance & sí / yes & presente en todos los casos \\
 Menger & sí / yes & presente en todos los casos \\
@@ -698,19 +742,24 @@ Clustering & sí / yes & presente en todos los casos \\
 Bridges & sí / yes & presente en todos los casos \\
 Articulation points & sí / yes & presente en todos los casos \\
 Biconnected components & sí / yes & presente en todos los casos \\
-\texttt{k-core} & sí / yes & presente en todos los casos \\
+\nolinkurl{k-core} & sí / yes & presente en todos los casos \\
 Triangle motifs & sí / yes & presente en todos los casos \\
 4-cycles & sí / yes & presente en todos los casos \\
 Quotient graph & sí / yes & presente en todos los casos \\
-\texttt{certificate\_count} & sí / yes & positivo en todos los casos \\
+\nolinkurl{certificate_count} & sí / yes & positivo en todos los
+casos \\
 \end{longtable}
 }
+
+\end{landscape}
 
 \subsubsection{4.3 Anatomía estructural resumida / Compact structural
 anatomy}\label{anatomuxeda-estructural-resumida-compact-structural-anatomy}
 
 \textbf{Tabla 6 / Table 6. Anatomía estructural resumida / Compact
 structural anatomy}
+
+\begin{landscape}\footnotesize
 
 {\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
@@ -747,17 +796,19 @@ Certificates
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-\texttt{jost\_liu\_triangle\_extended} & 0 & 0 & 1 & 2 & 1 & 0 & 1 &
+\nolinkurl{jost_liu_triangle_extended} & 0 & 0 & 1 & 2 & 1 & 0 & 1 &
 6 \\
-\texttt{jost\_liu\_bridge\_extended} & 7 & 6 & 7 & 1 & 0 & 0 & 7 & 38 \\
-\texttt{asai\_yamada\_dense\_extended} & 0 & 0 & 1 & 3 & 9 & 16 & 1 &
+\nolinkurl{jost_liu_bridge_extended} & 7 & 6 & 7 & 1 & 0 & 0 & 7 & 38 \\
+\nolinkurl{asai_yamada_dense_extended} & 0 & 0 & 1 & 3 & 9 & 16 & 1 &
 6 \\
-\texttt{ni\_ma\_karate\_club\_extended} & 2 & 2 & 4 & 4 & 44 & 145 & 4 &
+\nolinkurl{ni_ma_karate_club_extended} & 2 & 2 & 4 & 4 & 44 & 145 & 4 &
 20 \\
-\texttt{sreejith\_powergraph\_ieee118\_extended} & 5 & 6 & 7 & 3 & 51 &
+\nolinkurl{sreejith_powergraph_ieee118_extended} & 5 & 6 & 7 & 3 & 51 &
 55 & 7 & 36 \\
 \end{longtable}
 }
+
+\end{landscape}
 
 \subsubsection{4.4 Señales geométricas destacadas / Highlighted
 geometric
@@ -765,6 +816,8 @@ signals}\label{seuxf1ales-geomuxe9tricas-destacadas-highlighted-geometric-signal
 
 \textbf{Tabla 7 / Table 7. Señales geométricas destacadas / Highlighted
 geometric signals}
+
+\begin{landscape}\footnotesize
 
 {\def\LTcaptype{none} % do not increment counter
 \begin{longtable}[]{@{}
@@ -779,7 +832,7 @@ geometric signals}
 \begin{minipage}[b]{\linewidth}\raggedright
 Caso / Case
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
-\texttt{lambda2}
+\nolinkurl{lambda2}
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
 Entropic Ricci mean
 \end{minipage} & \begin{minipage}[b]{\linewidth}\raggedleft
@@ -795,21 +848,22 @@ Menger mean
 \endhead
 \bottomrule\noalign{}
 \endlastfoot
-\texttt{jost\_liu\_triangle\_extended} & - & 0.000000000000 &
+\nolinkurl{jost_liu_triangle_extended} & - & 0.000000000000 &
 0.000000000000 & 0.000000000000 & 1.000000000000 & 0.333333333333 \\
-\texttt{jost\_liu\_bridge\_extended} & 0.086741410401 & 0.000000000000 &
+\nolinkurl{jost_liu_bridge_extended} & 0.086741410401 & 0.000000000000 &
 -0.452380952381 & -0.296560846561 & 0.728571428571 & 0.000000000000 \\
-\texttt{asai\_yamada\_dense\_extended} & 0.615555276727 &
+\nolinkurl{asai_yamada_dense_extended} & 0.615555276727 &
 -0.001583348234 & -0.212632275132 & -0.139392269253 & 1.000000000000 &
 0.333333333333 \\
-\texttt{ni\_ma\_karate\_club\_extended} & 0.122350038082 &
-0.000193960035 & -0.617082850115 & -0.404532090631 & 0.748876802636 &
-0.303921568627 \\
-\texttt{sreejith\_powergraph\_ieee118\_extended} & 0.016301305554 &
+\nolinkurl{ni_ma_karate_club_extended} & 0.122350038082 & 0.000193960035
+& -0.617082850115 & -0.404532090631 & 0.748876802636 & 0.303921568627 \\
+\nolinkurl{sreejith_powergraph_ieee118_extended} & 0.016301305554 &
 -0.002912823714 & -0.581916959102 & -0.381478895411 & 0.534154319423 &
 0.234463276836 \\
 \end{longtable}
 }
+
+\end{landscape}
 
 \subsubsection{4.5 Lectura conjunta / Joint
 reading}\label{lectura-conjunta-joint-reading}
@@ -819,13 +873,15 @@ aparece cuando las familias geométricas y estructurales se leen juntas y
 no por separado. En el grafo puente, por ejemplo, la linealidad de la
 estructura, el alto número de puentes y articulaciones, y la baja
 conectividad espectral componen una imagen coherente de fragilidad
-sostenida por escasa redundancia. En \texttt{karate\_club\_graph}, en
+sostenida por escasa redundancia. En \nolinkurl{karate_club_graph}, en
 cambio, la señal espectral de separación, la abundancia de triángulos y
 la profundidad de core sitúan la lectura en un entorno de comunidad
-densa pero no homogénea. En \texttt{powergraph\_ieee118}, la negatividad
-media de ciertas magnitudes comparables se acompaña de una anatomía con
-puntos de corte, bloques estructurales y conectividad espectral baja,
-reforzando la lectura de una red operativa tensionada y heterogénea. La
+densa pero no homogénea. En \nolinkurl{powergraph_ieee118}, la
+negatividad media de ciertas magnitudes comparables se acompaña de una
+anatomía con puntos de corte, bloques estructurales y conectividad
+espectral baja, reforzando la lectura de una topología de benchmark
+heterogénea y estructuralmente vulnerable. Esta lectura es topológica y
+no constituye por sí sola una evaluación de estabilidad eléctrica. La
 cifra aislada sugiere; la constelación de observables empieza a
 explicar.
 
@@ -834,15 +890,17 @@ geometric and structural families are read together rather than in
 isolation. In the bridge-like graph, for instance, the linearity of the
 structure, the high number of bridges and articulation points, and the
 low spectral connectivity compose a coherent picture of fragility
-sustained by low redundancy. In \texttt{karate\_club\_graph}, by
+sustained by low redundancy. In \nolinkurl{karate_club_graph}, by
 contrast, the spectral split signal, the abundance of triangles, and the
 depth of the core place geometric reading in an environment of dense but
-nonhomogeneous community structure. In \texttt{powergraph\_ieee118}, the
-negative mean of certain comparable quantities is accompanied by an
+nonhomogeneous community structure. In \nolinkurl{powergraph_ieee118},
+the negative mean of certain comparable quantities is accompanied by an
 anatomy with cut points, structural blocks, and low spectral
-connectivity, reinforcing the reading of a tense and heterogeneous
-operational network. The isolated figure suggests; the observable
-constellation begins to explain.
+connectivity, supporting a reading of a heterogeneous and structurally
+vulnerable benchmark topology. This is a topological reading and does
+not by itself constitute an electrical-stability assessment. The
+isolated figure suggests; the observable constellation begins to
+explain.
 
 \subsection{5. Semántica de evidencia y alcance interpretativo /
 Evidence semantics and interpretive
@@ -905,8 +963,8 @@ degradations}\label{omisiones-y-degradaciones-declaradas-declared-omissions-and-
 de omisiones y degradaciones. Cuando una familia no entra limpiamente en
 un caso dado, esa ausencia no se oculta ni se reabsorbe en una
 apariencia de completitud homogénea; se registra como omisión efectiva
-del corpus. En el corpus actual, \texttt{node\_bakry} queda omitida en
-\texttt{karate\_club\_graph} y \texttt{powergraph\_ieee118}, y esa
+del corpus. En el corpus actual, \nolinkurl{node_bakry} queda omitida en
+\nolinkurl{karate_club_graph} y \nolinkurl{powergraph_ieee118}, y esa
 omisión forma parte del resultado documentado. La honestidad formal aquí
 no empobrece el trabajo: le da peso. Un corpus vale también por lo que
 se niega a fingir.
@@ -915,9 +973,9 @@ se niega a fingir.
 omissions and degradations. When a family does not enter cleanly into a
 given case, that absence is neither hidden nor reabsorbed into an
 appearance of homogeneous completeness; it is recorded as an effective
-omission of the corpus. In the current corpus, \texttt{node\_bakry}
-remains omitted in \texttt{karate\_club\_graph} and
-\texttt{powergraph\_ieee118}, and that omission is part of the
+omission of the corpus. In the current corpus, \nolinkurl{node_bakry}
+remains omitted in \nolinkurl{karate_club_graph} and
+\nolinkurl{powergraph_ieee118}, and that omission is part of the
 documented result. Formal honesty does not weaken the work here; it
 gives it weight. A corpus is also judged by what it refuses to pretend.
 
@@ -1134,29 +1192,29 @@ trabajo}\label{working-references-referencias-de-trabajo}
 \begin{itemize}
 \tightlist
 \item
-  \texttt{{[}R1{]}} Jost, J., and Liu, S. \emph{Ollivier's Ricci
+  \nolinkurl{[R1]} Jost, J., and Liu, S. \emph{Ollivier's Ricci
   curvature, local clustering and curvature-dimension inequalities on
   graphs.} arXiv:1103.4037.
 \item
-  \texttt{{[}R2{]}} Asai, M., and Yamada, T. \emph{Ollivier Ricci
+  \nolinkurl{[R2]} Asai, M., and Yamada, T. \emph{Ollivier Ricci
   curvature on graphs obtained by removing edges from complete graphs.}
   arXiv:2605.30830.
 \item
-  \texttt{{[}R3{]}} Ni, C.-C., Lin, Y.-Y., Gao, J., Gu, X., and Saucan,
+  \nolinkurl{[R3]} Ni, C.-C., Lin, Y.-Y., Gao, J., Gu, X., and Saucan,
   E. \emph{Community detection on networks with Ricci flow.} Scientific
   Reports 9, 9984 (2019). Preprint trail: arXiv:1907.03993.
 \item
-  \texttt{{[}R4{]}} Ma, L., and Yang, S. \emph{A modified Ricci flow on
+  \nolinkurl{[R4]} Ma, L., and Yang, S. \emph{A modified Ricci flow on
   arbitrary weighted graph.} arXiv:2408.09435.
 \item
-  \texttt{{[}R5{]}} Sreejith, R. P., et al.~\emph{Forman curvature for
+  \nolinkurl{[R5]} Sreejith, R. P., et al.~\emph{Forman curvature for
   complex networks.} Journal of Statistical Mechanics: Theory and
   Experiment 2016(6), 063206. Preprint trail: arXiv:1603.00386.
 \item
-  \texttt{{[}R6{]}} GraphRicciCurvature reference engine, compared
+  \nolinkurl{[R6]} GraphRicciCurvature reference engine, compared
   through the frozen artifact \url{graphricci_reference.md}.
 \item
-  \texttt{{[}R7{]}} Zachary, W. W. \emph{An information flow model for
+  \nolinkurl{[R7]} Zachary, W. W. \emph{An information flow model for
   conflict and fission in small groups.} Journal of Anthropological
   Research 33(4), 452-473 (1977).
 \end{itemize}
@@ -1167,17 +1225,17 @@ artefactos}\label{artifact-citations-citas-de-artefactos}
 \begin{itemize}
 \tightlist
 \item
-  \texttt{{[}A1{]}} Frozen extended baseline:
-  \href{../baselines/paper_extended_battery.json}{paper\_extended\_battery.json}
+  \nolinkurl{[A1]} Frozen extended baseline:
+  \url{paper_extended_battery.json}
 \item
-  \texttt{{[}A2{]}} Summary table artifact:
-  \url{paper_extended_battery_summary.csv}
+  \nolinkurl{[A2]} Summary table artifact:
+  \url{decliv_atlas_paper_extended_battery_summary.csv}
 \item
-  \texttt{{[}A3{]}} Reference alignment artifact:
-  \url{paper_extended_battery_reference.csv}
+  \nolinkurl{[A3]} Reference alignment artifact:
+  \url{decliv_atlas_paper_extended_battery_reference.csv}
 \item
-  \texttt{{[}A4{]}} PowerGraph IEEE118 local dataset manifest:
-  \href{../../../examples/datasets/external/powergraph_ieee118/manifest.json}{manifest.json}
+  \nolinkurl{[A4]} PowerGraph IEEE118 dataset manifest:
+  \href{../datasets/paper_dataset_export/external/powergraph_ieee118/manifest.json}{manifest.json}
 \end{itemize}
 
 \end{document}
